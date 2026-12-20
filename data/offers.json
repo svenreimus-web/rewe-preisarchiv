@@ -4,7 +4,7 @@
     "name": "REWE Vigheshan Gahndi oHG",
     "address": "Industriestraße 40, 65439 Flörsheim-Weilbach"
   },
-  "updated_at": "2026-12-14T22:00:05+01:00",
+  "updated_at": "2026-12-20T11:12:40+01:00",
   "products": [
     {
       "id": "rewe-bonne-maman-weniger-zucker-mehr-frucht-konfiture",
@@ -123,7 +123,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -406,7 +406,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -461,7 +461,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -780,7 +780,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -838,7 +838,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -893,7 +893,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -1267,7 +1267,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -1667,7 +1667,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -2111,7 +2111,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -2238,7 +2238,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -3716,7 +3716,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -3923,7 +3923,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -4828,7 +4828,7 @@
         }
       ],
       "store": "REWE",
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -16690,7 +16690,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -16831,7 +16831,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -17525,7 +17525,7 @@
           "quantity": "Kolumbien, je St."
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -18597,7 +18597,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -18752,7 +18752,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -19696,7 +19696,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -19985,7 +19985,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -20861,7 +20861,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -21672,7 +21672,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -22169,7 +22169,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -22604,7 +22604,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -22732,7 +22732,7 @@
           "quantity": "je 16-WL-Btl. (1 WL = 0.31) oder Colorwaschmittel Kraft Gel je 20-WL-Fl. (1 WL = 0.25)"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -22843,7 +22843,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37144,7 +37144,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37222,7 +37222,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37282,7 +37282,7 @@
           "quantity": "versch. Sorten, tiefgefroren, 270–440 g"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37360,7 +37360,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37438,7 +37438,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37516,7 +37516,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37594,7 +37594,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37654,7 +37654,7 @@
           "quantity": "Easy-Fill-Deckel, Temperaturvorwahl, Warmhaltefunktion"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37714,7 +37714,7 @@
           "quantity": "870 Watt, 4 wechselbare Aluguss-Platten"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37792,7 +37792,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37852,7 +37852,7 @@
           "quantity": "Farbe Grün oder Grau"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -37930,7 +37930,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38008,7 +38008,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38086,7 +38086,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38146,7 +38146,7 @@
           "quantity": "versch. Sorten, tiefgefroren, 270–440 g"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38224,7 +38224,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38302,7 +38302,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38380,7 +38380,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38458,7 +38458,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38518,7 +38518,7 @@
           "quantity": "Easy-Fill-Deckel, Temperaturvorwahl, Warmhaltefunktion"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38578,7 +38578,7 @@
           "quantity": "870 Watt, 4 wechselbare Aluguss-Platten"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38656,7 +38656,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38716,7 +38716,7 @@
           "quantity": "Farbe Grün oder Grau"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38794,7 +38794,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19"
@@ -38962,7 +38962,7 @@
           "quantity": "Ring oder Schwartenmagen"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -39055,7 +39055,7 @@
           "quantity": "ofengebacken, gluten-/"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -39122,7 +39122,7 @@
           "quantity": "deutscher Schnittkäse aus"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -39482,7 +39482,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -39843,7 +39843,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -40012,7 +40012,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -40916,7 +40916,7 @@
           "quantity": "Ring oder Schwartenmagen"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -41009,7 +41009,7 @@
           "quantity": "ofengebacken, gluten-/"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -41076,7 +41076,7 @@
           "quantity": "deutscher Schnittkäse aus"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -41436,7 +41436,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -41797,7 +41797,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -41966,7 +41966,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -42964,7 +42964,7 @@
           "quantity": "(laktosefrei durch Reifung) und"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -43185,7 +43185,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -43985,7 +43985,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -44683,7 +44683,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -46473,7 +46473,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -46582,7 +46582,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -46742,7 +46742,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -47234,7 +47234,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -47560,7 +47560,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -47654,7 +47654,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -48032,7 +48032,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -48287,7 +48287,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -49116,7 +49116,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -49428,7 +49428,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -50019,7 +50019,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -50121,7 +50121,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -50317,7 +50317,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -50429,7 +50429,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -60575,7 +60575,7 @@
           "quantity": "goldgelb geräuchert, auch"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -60663,7 +60663,7 @@
           "quantity": "Käsekrakauer (laktosefrei"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -60850,7 +60850,7 @@
           "quantity": "und Paprika, in einer feinen"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -61680,7 +61680,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -61835,7 +61835,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -61965,7 +61965,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -62177,7 +62177,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -62595,7 +62595,7 @@
           "quantity": "goldgelb geräuchert, auch"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -62683,7 +62683,7 @@
           "quantity": "Käsekrakauer (laktosefrei"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -62875,7 +62875,7 @@
           "quantity": "und Paprika, in einer feinen"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -63705,7 +63705,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -63860,7 +63860,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -63990,7 +63990,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -64202,7 +64202,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -64918,7 +64918,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -64965,7 +64965,7 @@
           "quantity": "mind. 50% Fett i. Tr., rotbraune"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -65642,7 +65642,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -65935,7 +65935,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -67404,7 +67404,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -68378,7 +68378,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -68487,7 +68487,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -68574,7 +68574,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -68603,7 +68603,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -68931,7 +68931,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -78175,7 +78175,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -80803,7 +80803,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -82749,7 +82749,7 @@
           "quantity": "Aquakultur, mit Haut, ideal"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -82775,7 +82775,7 @@
           "quantity": "mind. 45% Fett i. Tr., gehaltvoll"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -83013,7 +83013,7 @@
           "quantity": "erhält diese Spezialität sein"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -83038,7 +83038,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -83105,7 +83105,7 @@
           "quantity": "aus Schafsmilch, mind"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -83767,7 +83767,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -84771,7 +84771,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -92769,7 +92769,7 @@
           "quantity": "(laktosefrei durch Reifung) und"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -93623,7 +93623,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -95101,7 +95101,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -95981,7 +95981,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -97396,7 +97396,7 @@
           "quantity": "Rinderbraten ohne Knochen"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -97715,7 +97715,7 @@
           "quantity": "fein gehackt oder Würzige"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -97809,7 +97809,7 @@
           "quantity": "gereift, Heugeschmack"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -98465,7 +98465,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -99533,7 +99533,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -99633,7 +99633,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -100846,7 +100846,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -101014,7 +101014,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -108656,7 +108656,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -108834,7 +108834,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -109748,7 +109748,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -109902,7 +109902,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -110294,7 +110294,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -110527,7 +110527,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -110637,7 +110637,7 @@
           "quantity": "Druck: 19 bar, Wassertank"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -110888,7 +110888,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -111066,7 +111066,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -111980,7 +111980,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -112134,7 +112134,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -112505,7 +112505,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -112738,7 +112738,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -112848,7 +112848,7 @@
           "quantity": "Druck: 19 bar, Wassertank"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -114201,7 +114201,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -114303,7 +114303,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -116809,7 +116809,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -116911,7 +116911,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -117371,7 +117371,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -117554,7 +117554,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -125103,7 +125103,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -125171,7 +125171,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -126271,7 +126271,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -127094,7 +127094,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -128236,7 +128236,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -128430,7 +128430,7 @@
           "quantity": "mind. 58% Fett i. Tr., mind"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -129277,7 +129277,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -129302,7 +129302,7 @@
           "quantity": "Brasilien, Sorte: siehe Etikett, Kl. I, je St."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -129437,7 +129437,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -129813,7 +129813,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -129842,7 +129842,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -130359,7 +130359,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -130498,7 +130498,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -130549,7 +130549,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -130578,7 +130578,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -131037,7 +131037,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -131571,7 +131571,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -131724,7 +131724,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -131775,7 +131775,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -131804,7 +131804,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -132177,7 +132177,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -132436,7 +132436,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -139819,7 +139819,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -139870,7 +139870,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -139899,7 +139899,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -140247,7 +140247,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -140545,7 +140545,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -140682,7 +140682,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -140755,7 +140755,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -141006,7 +141006,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -141194,7 +141194,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -142462,7 +142462,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -149632,16 +149632,16 @@
       "store": "EDEKA_BUCH",
       "history": [
         {
-          "date": "2026-11-23",
+          "date": "2026-12-14",
           "price": 2.49,
           "quantity": ""
         }
       ],
       "active": false,
-      "last_seen": "2026-11-23",
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-11-28",
-      "source_page": 14
+      "last_seen": "2026-12-14",
+      "valid_from": "2026-12-14",
+      "valid_until": "2026-12-19",
+      "source_page": 15
     },
     {
       "id": "edeka_buch-auch",
@@ -151482,16 +151482,16 @@
       "store": "EDEKA_HALLER",
       "history": [
         {
-          "date": "2026-11-23",
+          "date": "2026-12-14",
           "price": 2.49,
           "quantity": ""
         }
       ],
       "active": false,
-      "last_seen": "2026-11-23",
-      "valid_from": "2026-11-23",
-      "valid_until": "2026-11-28",
-      "source_page": 14
+      "last_seen": "2026-12-14",
+      "valid_from": "2026-12-14",
+      "valid_until": "2026-12-19",
+      "source_page": 15
     },
     {
       "id": "edeka_haller-auch",
@@ -156295,7 +156295,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -156588,7 +156588,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -158861,7 +158861,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -159176,7 +159176,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -159205,7 +159205,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -159256,7 +159256,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182070,7 +182070,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182092,7 +182092,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182114,7 +182114,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182136,7 +182136,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182158,7 +182158,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182180,7 +182180,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182202,7 +182202,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182224,7 +182224,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182246,7 +182246,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182268,7 +182268,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182290,7 +182290,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182312,7 +182312,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182332,7 +182332,7 @@
           "quantity": "Deutschland/Frankreich/Belgien: »Die Feinen« Sorte: siehe Etikett, Kocheigenschaft: vorkochend, Qualität I,"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182354,7 +182354,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182374,7 +182374,7 @@
           "quantity": "ausreichend für 18 Liter, je Dose"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182396,7 +182396,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182418,7 +182418,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182440,7 +182440,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182462,7 +182462,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182484,7 +182484,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182506,7 +182506,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182526,7 +182526,7 @@
           "quantity": "Italien, Kl. I, je St."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182548,7 +182548,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182570,7 +182570,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182592,7 +182592,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182614,7 +182614,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182636,7 +182636,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182658,7 +182658,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182680,7 +182680,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182702,7 +182702,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182724,7 +182724,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182746,7 +182746,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182768,7 +182768,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182790,7 +182790,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182812,7 +182812,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182834,7 +182834,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182856,7 +182856,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182878,7 +182878,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182900,7 +182900,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182922,7 +182922,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182944,7 +182944,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182966,7 +182966,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -182988,7 +182988,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183008,7 +183008,7 @@
           "quantity": "versch. Farben, für die Innendekoration, je Topf"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183028,7 +183028,7 @@
           "quantity": "in dekorativer Keramik, versch. Farben, je Topf"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183048,7 +183048,7 @@
           "quantity": "mit winterlicher Dekoration, in passender Weihnachtskeramik, je Topf"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183068,7 +183068,7 @@
           "quantity": "»Princettia Trio«, drei versch. Farben im Topf, je Topf"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183088,7 +183088,7 @@
           "quantity": "versch. Farben, mit Schnittblumennahrung, je Strauß"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183108,7 +183108,7 @@
           "quantity": "mit Schnittblumennahrung, je Bund"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183130,7 +183130,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183152,7 +183152,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183174,7 +183174,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183196,7 +183196,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183218,7 +183218,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183240,7 +183240,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183262,7 +183262,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183284,7 +183284,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183306,7 +183306,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183328,7 +183328,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183348,7 +183348,7 @@
           "quantity": "100 GB ALLNET FLAT"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183368,7 +183368,7 @@
           "quantity": "50 GB ALLNET FLAT"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183388,7 +183388,7 @@
           "quantity": "25 GB ALLNET FLAT"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183410,7 +183410,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183432,7 +183432,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183454,7 +183454,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183476,7 +183476,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183498,7 +183498,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183520,7 +183520,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183542,7 +183542,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183564,7 +183564,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183586,7 +183586,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183608,7 +183608,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183630,7 +183630,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183652,7 +183652,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183674,7 +183674,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183696,7 +183696,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183718,7 +183718,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183740,7 +183740,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183762,7 +183762,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183784,7 +183784,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183806,7 +183806,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183828,7 +183828,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183850,7 +183850,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183872,7 +183872,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183894,7 +183894,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183916,7 +183916,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183938,7 +183938,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183960,7 +183960,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -183982,7 +183982,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184004,7 +184004,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184026,7 +184026,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184048,7 +184048,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184070,7 +184070,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184092,7 +184092,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184114,7 +184114,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184136,7 +184136,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184158,7 +184158,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184180,7 +184180,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184202,7 +184202,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184224,7 +184224,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184246,7 +184246,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184268,7 +184268,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184290,7 +184290,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184312,7 +184312,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184334,7 +184334,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184356,7 +184356,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184378,7 +184378,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184400,7 +184400,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184422,7 +184422,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184444,7 +184444,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184466,7 +184466,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184488,7 +184488,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184510,7 +184510,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184532,7 +184532,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184554,7 +184554,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184576,7 +184576,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184598,7 +184598,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184620,7 +184620,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184642,7 +184642,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184664,7 +184664,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184686,7 +184686,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184708,7 +184708,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184730,7 +184730,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184752,7 +184752,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184774,7 +184774,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184796,7 +184796,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184818,7 +184818,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184840,7 +184840,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184862,7 +184862,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184884,7 +184884,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184906,7 +184906,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184928,7 +184928,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184950,7 +184950,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184972,7 +184972,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -184994,7 +184994,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185016,7 +185016,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185038,7 +185038,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185060,7 +185060,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185082,7 +185082,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185104,7 +185104,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185126,7 +185126,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185148,7 +185148,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185170,7 +185170,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185192,7 +185192,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185214,7 +185214,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185236,7 +185236,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185258,7 +185258,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185280,7 +185280,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185302,7 +185302,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185324,7 +185324,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185344,7 +185344,7 @@
           "quantity": "5 in 1, je 44-Tab-Pckg. (1 Tab = 0.16) oder All in 1 Extra Geschirrreingetabs je 58-Tab-Pckg. (1 Tab = 0.12)"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185366,7 +185366,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185388,7 +185388,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185410,7 +185410,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185432,7 +185432,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185454,7 +185454,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185476,7 +185476,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185498,7 +185498,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185520,7 +185520,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185542,7 +185542,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185564,7 +185564,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185586,7 +185586,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185608,7 +185608,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185628,7 +185628,7 @@
           "quantity": "Größen: M-XL je St."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185648,7 +185648,7 @@
           "quantity": "flexibel ausrichtbar, stufenlos dimmbar, inkl. magnetischer Wandhalterung zum Kleben oder Schrauben, inkl. USB-C-Ladekabel je St."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185668,7 +185668,7 @@
           "quantity": "3 versch. Modelle in je 3 versch. Farben je Set Dioptrien: +1,0 bis +3,5 je Set"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185688,7 +185688,7 @@
           "quantity": "versch. Ausführungen je St."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185708,7 +185708,7 @@
           "quantity": "Pili Pili - Das verrückte Zahlen-spiel 12.99, Play - the music party game 17.99 versch. Ausführungen Pckg."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185728,7 +185728,7 @@
           "quantity": "Hitster »Battle of Generation«3 je Pckg. 19.99, Hitster »Flying Mic«3 kompatibel mit allen Hitster-Versionen je Pckg. 26.99"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185748,7 +185748,7 @@
           "quantity": "14 Projektionen mit versch. Farben, verstellbarer Kopf inkl. Fernbedienung je St."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185768,7 +185768,7 @@
           "quantity": "außen: 95% Polyester, 4% Polyamid, 1% Elasthan 4% Polyethyl; 100% Polyester one size je Paar"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185788,7 +185788,7 @@
           "quantity": "je Set"
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185808,7 +185808,7 @@
           "quantity": "versch. Farben3 je St."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185828,7 +185828,7 @@
           "quantity": "Winke-Sammelfiguren3 je Pckg."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185848,7 +185848,7 @@
           "quantity": "je St."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185868,7 +185868,7 @@
           "quantity": "95% Baumwolle, 5% Elasthan Größen: M-XL je Pckg."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -185888,7 +185888,7 @@
           "quantity": "Größe: 39/42-43/46 je Pckg."
         }
       ],
-      "active": true,
+      "active": false,
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
       "last_seen": "2026-12-14"
@@ -190620,7 +190620,7 @@
           "quantity": "Rinderbraten ohne Knochen"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190641,7 +190641,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190662,7 +190662,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190683,7 +190683,7 @@
           "quantity": "Schweinelachs, fein geräuchert"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190704,7 +190704,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190725,7 +190725,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190746,7 +190746,7 @@
           "quantity": "Schwarzwälder Schinken"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190767,7 +190767,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190788,7 +190788,7 @@
           "quantity": "gemischt aus Schweine- und"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190809,7 +190809,7 @@
           "quantity": "fein gehackt oder Würzige"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190830,7 +190830,7 @@
           "quantity": "mediterran gewürzt und mit"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190851,7 +190851,7 @@
           "quantity": "gereift, Heugeschmack"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190872,7 +190872,7 @@
           "quantity": "Agur französischer Edelpilz"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190893,7 +190893,7 @@
           "quantity": "mind. 58% Fett i. Tr., mind"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190914,7 +190914,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190935,7 +190935,7 @@
           "quantity": "ein leichter und frischer Genuss"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190956,7 +190956,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190977,7 +190977,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -190998,7 +190998,7 @@
           "quantity": "aus Spanien oder Griechenland"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191019,7 +191019,7 @@
           "quantity": "aus Süddeutschland, Klasse I"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191040,7 +191040,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191061,7 +191061,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191082,7 +191082,7 @@
           "quantity": "oder Schnittlauch"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191103,7 +191103,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191124,7 +191124,7 @@
           "quantity": "festkochend, Sorte siehe Etikett"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191145,7 +191145,7 @@
           "quantity": "Farben, ohne Übertopf, Stück oder"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191166,7 +191166,7 @@
           "quantity": "Orchideen und weihnacht"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191187,7 +191187,7 @@
           "quantity": "Stück oder Amaryllisstrauß"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191208,7 +191208,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191229,7 +191229,7 @@
           "quantity": "versch. Sorten, 175–195 g"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191250,7 +191250,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191271,7 +191271,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191292,7 +191292,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191313,7 +191313,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191334,7 +191334,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191355,28 +191355,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
-      "last_seen": "2026-12-14",
-      "valid_from": "2026-12-14",
-      "valid_until": "2026-12-19",
-      "source_page": 15
-    },
-    {
-      "id": "edeka_buch-vegan-like-meat-chicken-und-weitere-sorten-aus-soja",
-      "name": "Vegan Like Meat Chicken und weitere Sorten, aus Soja",
-      "brand": "",
-      "quantity": "",
-      "category": "Markt-Angebot",
-      "image": "./data/edeka-images/edeka_buch/edeka_buch-vegan-like-meat-chicken-und-weitere-sorten-aus-soja.jpg",
-      "store": "EDEKA_BUCH",
-      "history": [
-        {
-          "date": "2026-12-14",
-          "price": 2.49,
-          "quantity": ""
-        }
-      ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191397,7 +191376,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191418,7 +191397,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191439,7 +191418,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191460,7 +191439,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191481,7 +191460,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191502,7 +191481,7 @@
           "quantity": "versch. Sorten, tiefgefroren"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191523,7 +191502,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191546,7 +191525,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191567,7 +191546,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191590,7 +191569,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191613,7 +191592,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191634,7 +191613,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191655,7 +191634,7 @@
           "quantity": "getrocknetes Rindfleisch"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191676,7 +191655,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191697,7 +191676,7 @@
           "quantity": "mind. 22 Monate gereift"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191718,7 +191697,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191741,7 +191720,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191762,7 +191741,7 @@
           "quantity": "oder Panna Cotta"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191783,7 +191762,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191804,7 +191783,7 @@
           "quantity": "vorgebacken, tiefgefroren"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191827,7 +191806,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191848,7 +191827,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191869,7 +191848,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191890,7 +191869,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191911,7 +191890,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191932,7 +191911,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191953,7 +191932,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191974,7 +191953,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -191995,7 +191974,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192016,7 +191995,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192037,7 +192016,7 @@
           "quantity": "330–670 g, Abtropfgewicht"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192058,7 +192037,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192079,7 +192058,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192100,7 +192079,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192121,7 +192100,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192142,7 +192121,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192163,7 +192142,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192184,7 +192163,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192205,7 +192184,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192226,7 +192205,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192249,7 +192228,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192270,7 +192249,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192291,7 +192270,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192312,7 +192291,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192333,7 +192312,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192354,7 +192333,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192375,7 +192354,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192396,7 +192375,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192417,7 +192396,7 @@
           "quantity": "mit hauseigenem Sauerteig"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192438,7 +192417,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192461,7 +192440,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192482,7 +192461,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192503,7 +192482,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192526,7 +192505,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192547,7 +192526,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192568,7 +192547,7 @@
           "quantity": "Alkoholfrei und weitere"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192591,7 +192570,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192612,7 +192591,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192635,7 +192614,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192656,7 +192635,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192677,7 +192656,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192700,7 +192679,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192723,7 +192702,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192744,7 +192723,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192765,7 +192744,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192786,7 +192765,7 @@
           "quantity": "schützt bis –30 °C, mit Zitrusduft"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192807,7 +192786,7 @@
           "quantity": "Schokolade Spielzeug"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192828,7 +192807,7 @@
           "quantity": "versch. Sorten, 650–750 g"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192849,7 +192828,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192870,7 +192849,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192891,7 +192870,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192912,7 +192891,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192933,7 +192912,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192954,7 +192933,7 @@
           "quantity": "Schweinelachs, fein geräuchert"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192975,7 +192954,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -192996,7 +192975,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193017,7 +192996,7 @@
           "quantity": "Schwarzwälder Schinken"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193038,7 +193017,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193059,7 +193038,7 @@
           "quantity": "gemischt aus Schweine- und"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193080,7 +193059,7 @@
           "quantity": "mediterran gewürzt und mit"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193101,7 +193080,7 @@
           "quantity": "Agur französischer Edelpilz"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193122,7 +193101,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193143,7 +193122,7 @@
           "quantity": "ein leichter und frischer Genuss"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193164,7 +193143,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193185,7 +193164,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193206,7 +193185,7 @@
           "quantity": "aus Spanien oder Griechenland"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193227,7 +193206,7 @@
           "quantity": "aus Süddeutschland, Klasse I"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193248,7 +193227,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193269,7 +193248,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193290,7 +193269,7 @@
           "quantity": "oder Schnittlauch"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193311,7 +193290,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193332,7 +193311,7 @@
           "quantity": "festkochend, Sorte siehe Etikett"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193353,7 +193332,7 @@
           "quantity": "Farben, ohne Übertopf, Stück oder"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193374,7 +193353,7 @@
           "quantity": "Orchideen und weihnacht"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193395,7 +193374,7 @@
           "quantity": "Stück oder Amaryllisstrauß"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193416,7 +193395,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193437,7 +193416,7 @@
           "quantity": "versch. Sorten, 175–195 g"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193458,7 +193437,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193479,7 +193458,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193500,7 +193479,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193521,7 +193500,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193542,7 +193521,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193563,28 +193542,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
-      "last_seen": "2026-12-14",
-      "valid_from": "2026-12-14",
-      "valid_until": "2026-12-19",
-      "source_page": 15
-    },
-    {
-      "id": "edeka_haller-vegan-like-meat-chicken-und-weitere-sorten-aus-soja",
-      "name": "Vegan Like Meat Chicken und weitere Sorten, aus Soja",
-      "brand": "",
-      "quantity": "",
-      "category": "Markt-Angebot",
-      "image": "./data/edeka-images/edeka_haller/edeka_haller-vegan-like-meat-chicken-und-weitere-sorten-aus-soja.jpg",
-      "store": "EDEKA_HALLER",
-      "history": [
-        {
-          "date": "2026-12-14",
-          "price": 2.49,
-          "quantity": ""
-        }
-      ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193605,7 +193563,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193626,7 +193584,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193647,7 +193605,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193668,7 +193626,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193689,7 +193647,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193710,7 +193668,7 @@
           "quantity": "versch. Sorten, tiefgefroren"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193731,7 +193689,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193754,7 +193712,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193775,7 +193733,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193798,7 +193756,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193821,7 +193779,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193842,7 +193800,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193863,7 +193821,7 @@
           "quantity": "getrocknetes Rindfleisch"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193884,7 +193842,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193905,7 +193863,7 @@
           "quantity": "mind. 22 Monate gereift"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193926,7 +193884,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193949,7 +193907,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193970,7 +193928,7 @@
           "quantity": "oder Panna Cotta"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -193991,7 +193949,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194012,7 +193970,7 @@
           "quantity": "vorgebacken, tiefgefroren"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194035,7 +193993,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194056,7 +194014,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194077,7 +194035,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194098,7 +194056,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194119,7 +194077,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194140,7 +194098,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194161,7 +194119,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194182,7 +194140,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194203,7 +194161,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194224,7 +194182,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194245,7 +194203,7 @@
           "quantity": "330–670 g, Abtropfgewicht"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194266,7 +194224,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194287,7 +194245,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194308,7 +194266,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194329,7 +194287,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194350,7 +194308,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194371,7 +194329,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194392,7 +194350,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194413,7 +194371,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194434,7 +194392,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194457,7 +194415,7 @@
           "normalized_unit": "kg"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194478,7 +194436,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194499,7 +194457,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194520,7 +194478,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194541,7 +194499,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194562,7 +194520,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194583,7 +194541,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194604,7 +194562,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194625,7 +194583,7 @@
           "quantity": "mit hauseigenem Sauerteig"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194646,7 +194604,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194669,7 +194627,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194690,7 +194648,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194711,7 +194669,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194734,7 +194692,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194755,7 +194713,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194776,7 +194734,7 @@
           "quantity": "Alkoholfrei und weitere"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194799,7 +194757,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194820,7 +194778,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194843,7 +194801,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194864,7 +194822,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194885,7 +194843,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194908,7 +194866,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194931,7 +194889,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194952,7 +194910,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194973,7 +194931,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -194994,7 +194952,7 @@
           "quantity": "schützt bis –30 °C, mit Zitrusduft"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195015,7 +194973,7 @@
           "quantity": "Schokolade Spielzeug"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195036,7 +194994,7 @@
           "quantity": "versch. Sorten, 650–750 g"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195057,7 +195015,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195078,7 +195036,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195099,7 +195057,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195120,7 +195078,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195141,7 +195099,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195162,7 +195120,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195183,7 +195141,7 @@
           "quantity": "festkochend oder festkochend"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195204,7 +195162,7 @@
           "quantity": "Hausfrauenart, aus den"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195225,7 +195183,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195246,7 +195204,7 @@
           "quantity": "braun gebratene Kartoffel"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195267,7 +195225,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195288,7 +195246,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195309,7 +195267,7 @@
           "quantity": "Schnittkäse, mind. 50% Fett i"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195330,7 +195288,7 @@
           "quantity": "pikanten, mit Sahne"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195351,7 +195309,7 @@
           "quantity": "Prosciutto Crudo, Coppa, Salame"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195372,7 +195330,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195393,7 +195351,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195414,7 +195372,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195435,7 +195393,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195456,7 +195414,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195477,7 +195435,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195500,7 +195458,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195521,7 +195479,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195542,7 +195500,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195563,7 +195521,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195584,7 +195542,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195605,7 +195563,7 @@
           "quantity": "84–92 Waschladungen"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195626,7 +195584,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195647,7 +195605,7 @@
           "quantity": "versch. Sorten, 200–250 g"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195668,7 +195626,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195689,7 +195647,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195712,7 +195670,7 @@
           "normalized_unit": "l"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195733,7 +195691,7 @@
           "quantity": "6 Kuchengabeln, 6 Menü"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195754,7 +195712,7 @@
           "quantity": "Made to last"
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195775,7 +195733,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195796,7 +195754,7 @@
           "quantity": ""
         }
       ],
-      "active": true,
+      "active": false,
       "last_seen": "2026-12-14",
       "valid_from": "2026-12-14",
       "valid_until": "2026-12-19",
@@ -195805,20 +195763,20 @@
   ],
   "source": "https://prospektewoche.de/rewe",
   "last_import_count": {
-    "REWE": 270,
+    "REWE": 0,
     "GLOBUS": 417,
-    "EDEKA_BUCH": 147,
-    "EDEKA_HALLER": 188,
-    "total": 1022
+    "EDEKA_BUCH": 0,
+    "EDEKA_HALLER": 0,
+    "total": 417
   },
   "sources": {
-    "REWE": "https://prospektewoche.de/rewe",
+    "REWE": "https://www.rewe.de/angebote/floersheim-weilbach/240367/rewe-markt-industriestrasse-40/",
     "GLOBUS": "https://prospektewoche.de/globus",
     "GLOBUS_market_confirmation": "https://www.globus.de/hattersheim/aktuelles-prospekt.php",
     "EDEKA_BUCH": "https://blaetterkatalog.edeka.de/SUEDWEST/MG_328_ED_ABH/blaetterkatalog/pdf/complete.pdf",
     "EDEKA_HALLER": "https://blaetterkatalog.edeka.de/SUEDWEST/MG_328_EC_Raunheim/blaetterkatalog/pdf/complete.pdf"
   },
-  "active_offer_count": 1018,
+  "active_offer_count": 413,
   "validity": {
     "REWE": {
       "valid_from": "2026-12-14",
@@ -195833,20 +195791,20 @@
       "checked_at": "2026-10-21T10:55:45+02:00"
     },
     "EDEKA_BUCH": {
-      "valid_from": "2026-12-14",
-      "valid_until": "2026-12-19",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-24",
       "source": "https://blaetterkatalog.edeka.de/SUEDWEST/MG_328_ED_ABH/blaetterkatalog/pdf/complete.pdf",
       "mode": "official_leaflet_pdf_strong_pairs_with_images",
-      "images": 135,
-      "pages": 50
+      "images": 164,
+      "pages": 53
     },
     "EDEKA_HALLER": {
-      "valid_from": "2026-12-14",
-      "valid_until": "2026-12-19",
+      "valid_from": "2026-12-21",
+      "valid_until": "2026-12-24",
       "source": "https://blaetterkatalog.edeka.de/SUEDWEST/MG_328_EC_Raunheim/blaetterkatalog/pdf/complete.pdf",
       "mode": "official_leaflet_pdf_strong_pairs_with_images",
-      "images": 176,
-      "pages": 58
+      "images": 211,
+      "pages": 65
     }
   },
   "price_tracking": {
