@@ -1,12 +1,12 @@
 """Market-specific REWE offers, using the same public tile endpoint as REWE.de."""
 import json
 import re
+import subprocess
 from collections import Counter
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urlparse
 from zoneinfo import ZoneInfo
-import requests
 from lxml import html
 from crawler_pages import history_observation, upsert_history
 
@@ -56,14 +56,27 @@ def market_confirmed(root):
     return False
 
 
-def fetch_page(session,url):
-    response=session.get(url,timeout=45)
-    response.raise_for_status()
-    target=urlparse(response.url)
-    if target.hostname!='www.rewe.de' or MARKET_ID not in target.path.split('/'):
-        raise RuntimeError(f'Unerwartete Weiterleitung: {response.url}')
-    return tree(response.content)
+def curl(url,payload=None):
+    cmd=['curl','--fail','--silent','--show-error','--location','--max-time','45','--write-out','\n%{url_effective}',url]
+    raw_input=None
+    if payload is not None:
+        cmd+=['--header','Accept: application/json','--header','Content-Type: application/json','--header','Rd-Client-Href: '+SOURCE,'--data-binary','@-']
+        raw_input=json.dumps(payload).encode('utf-8')
+    result=subprocess.run(cmd,input=raw_input,capture_output=True,timeout=50)
+    if result.returncode:
+        raise RuntimeError(f'Offizieller Abruf fehlgeschlagen: {result.stderr.decode("utf-8",errors="replace")}')
+    body,effective=result.stdout.rsplit(b'\n',1)
+    target=urlparse(effective.decode('ascii'))
+    if target.scheme!='https' or target.hostname!='www.rewe.de':
+        raise RuntimeError(f'Unerwartete Weiterleitung: {target.geturl()}')
+    return body,target
 
+
+def fetch_page(url):
+    body,target=curl(url)
+    if MARKET_ID not in target.path.split('/'):
+        raise RuntimeError(f'Unerwartete Marktseite: {target.geturl()}')
+    return tree(body)
 
 def collect_listings(root):
     if not market_confirmed(root):
@@ -117,32 +130,31 @@ def parse_tile(raw,nan,week):
 
 def fetch_offers():
     today=datetime.now(TZ).date()
-    with requests.Session() as session:
-        listing=fetch_page(session,SOURCE)
-        records=collect_listings(listing)
-        week=next(iter(records.values()))['week']
-        market=fetch_page(session,MARKET_PAGE)
-        if not market_confirmed(market):
-            raise ValueError('Marktadresse auf Marktseite nicht bestätigt')
-        period=official_week(week,clean(market.text_content()),today)
-        offers=[]; skipped=0; ids=list(records)
-        for start in range(0,len(ids),30):
-            chunk=ids[start:start+30]
-            payload=[{'id':nan,'namespace':'cor','name':'offer-tile-by-nan','params':
-                      {'nan':nan,'wwIdent':MARKET_ID,'week':week,'showDuration':'auto','enableDetailDeeplink':'true','crossOutPriceArrowStyle':records[nan]['arrow']}} for nan in chunk]
-            response=session.post(TILE_API,json=payload,headers={'Accept':'application/json','Rd-Client-Href':SOURCE},timeout=45)
-            response.raise_for_status()
-            tiles=response.json()
-            if not isinstance(tiles,list) or Counter(x.get('id') for x in tiles)!=Counter(chunk):
-                raise ValueError('Unvollständige oder unerwartete Angebotsantwort')
-            for x in tiles:
-                nan=x['id']
-                if 'content' not in x:
-                    raise ValueError(f'Angebot nicht abrufbar: {nan}')
-                offer=parse_tile(x['content'],nan,week)
-                if offer is None:skipped+=1
-                else:offers.append(offer)
-            print(STORE,'Kacheln geladen:',min(start+30,len(ids)),'/',len(ids),flush=True)
+    listing=fetch_page(SOURCE)
+    records=collect_listings(listing)
+    week=next(iter(records.values()))['week']
+    market=fetch_page(MARKET_PAGE)
+    if not market_confirmed(market):
+        raise ValueError('Marktadresse auf Marktseite nicht bestätigt')
+    period=official_week(week,clean(market.text_content()),today)
+    offers=[]; skipped=0; ids=list(records)
+    for start in range(0,len(ids),30):
+        chunk=ids[start:start+30]
+        payload=[{'id':nan,'namespace':'cor','name':'offer-tile-by-nan','params':
+                  {'nan':nan,'wwIdent':MARKET_ID,'week':week,'showDuration':'auto','enableDetailDeeplink':'true','crossOutPriceArrowStyle':records[nan]['arrow']}} for nan in chunk]
+        body,target=curl(TILE_API,payload)
+        if target.path!='/api/frontend-includes':raise ValueError('Unerwartete Angebotsantwort')
+        tiles=json.loads(body)
+        if not isinstance(tiles,list) or Counter(x.get('id') for x in tiles)!=Counter(chunk):
+            raise ValueError('Unvollständige oder unerwartete Angebotsantwort')
+        for x in tiles:
+            nan=x['id']
+            if 'content' not in x:
+                raise ValueError(f'Angebot nicht abrufbar: {nan}')
+            offer=parse_tile(x['content'],nan,week)
+            if offer is None:skipped+=1
+            else:offers.append(offer)
+        print(STORE,'Kacheln geladen:',min(start+30,len(ids)),'/',len(ids),flush=True)
     if len(offers)<MIN_OFFERS:
         raise ValueError(f'Zu wenige reguläre Angebote: {len(offers)}')
     print(STORE,'reguläre Angebote',len(offers),'Bonus-/Ab-Angebote ohne Festpreis',skipped,'Zeitraum',period)
