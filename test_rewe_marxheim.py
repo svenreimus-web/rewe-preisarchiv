@@ -1,4 +1,6 @@
 import unittest
+import tempfile,json
+from pathlib import Path
 from datetime import date
 import rewe_marxheim as m
 
@@ -29,6 +31,14 @@ class MarxheimTests(unittest.TestCase):
     def test_wrong_market_or_week_rejected(self):
         for raw in (tile(market='240367'),tile(week='2027/01'),tile(nan='456')):
             with self.assertRaises(ValueError):m.parse_tile(raw,'123','2026/53')
+
+    def test_snapshot_never_used_for_later_weeks(self):
+        with tempfile.TemporaryDirectory() as folder:
+            f=Path(folder)/'snapshot.json'
+            offers=[{'id':f'rewe_marxheim-{i}'} for i in range(25)]
+            f.write_text(json.dumps({'market_id':m.MARKET_ID,'source':m.SOURCE,'valid_from':'2026-12-28','valid_until':'2027-01-02','offers':offers}))
+            self.assertEqual(len(m.read_verified_snapshot(date(2027,1,1),f)[0]),25)
+            with self.assertRaises(ValueError):m.read_verified_snapshot(date(2027,1,3),f)
 
     def test_archive_preserved_and_repeat_idempotent(self):
         original={'id':'rewe-original','store':'REWE','active':True,'history':[{'date':'2026-12-20','price':1}]}

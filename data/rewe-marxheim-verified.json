@@ -1,0 +1,1626 @@
+{
+  "market_id": "240254",
+  "source": "https://www.rewe.de/angebote/hofheim-a-t-marxheim/240254/rewe-ahornstrasse-9/",
+  "captured_at": "2027-01-01T18:48:41+01:00",
+  "valid_from": "2026-12-28",
+  "valid_until": "2027-01-02",
+  "offers": [
+    {
+      "id": "rewe_marxheim-4584171",
+      "name": "Knorr Schlemmersauce",
+      "quantity": "versch. Sorten, je 250-ml-Fl., (1 l = 3,96 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/4584171/9206200-122_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-7622563",
+      "name": "Haribo Fruchtgummi oder Lakritz",
+      "quantity": "versch. Sorten, je 750-g-Dose, (1 kg = 4,92 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7622563/42121899-17_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.69
+    },
+    {
+      "id": "rewe_marxheim-910968",
+      "name": "Nutella",
+      "quantity": "je 500-g-Glas, (1 kg = 5,98 €)",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/0910968/18671530-64_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-1234722",
+      "name": "Coppenrath & Wiese Unsere Goldstücke 9 Weizenbrötchen",
+      "quantity": "tiefgefroren, je 450-g-Btl., (1 kg = 3,31 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1234722/23887647-44_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-7238790",
+      "name": "Bergader Bergbauern Käse mild-nussig",
+      "quantity": "Schnittkäse, 48% Fett i.Tr., je 150-g-Pckg., (1 kg = 10,60 €)",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/7238790/27521609-26_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.59
+    },
+    {
+      "id": "rewe_marxheim-153046",
+      "name": "Happy Day Saft oder Nektar",
+      "quantity": "versch. Sorten, aus Konzentrat, je 1-l-Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0153046/988890-369_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.89
+    },
+    {
+      "id": "rewe_marxheim-1008534",
+      "name": "Followfood Thunfisch Filets",
+      "quantity": "in eigenem Saft, je 185-g-Dose, (1 kg = 21,46 €), 130 g Abtropfgewicht",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1008534/21817144-70_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.79
+    },
+    {
+      "id": "rewe_marxheim-9416605",
+      "name": "Mars Celebrations",
+      "quantity": "je 173-g-Pckg., (1 kg = 16,13 €)",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/9416605/56347931-16_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.79
+    },
+    {
+      "id": "rewe_marxheim-9445792",
+      "name": "Green Force Wiener Art oder Mini-Frika",
+      "quantity": "je 180-g-Schale, (1 kg = 13,83 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9445792/55017694-25_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.49
+    },
+    {
+      "id": "rewe_marxheim-6443931",
+      "name": "Kinder Maxi King",
+      "quantity": "je 3 x 35-g-Pckg., (1 kg = 13,24 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/6443931/2469280-89_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.39
+    },
+    {
+      "id": "rewe_marxheim-3285069",
+      "name": "Tempo feuchtes Toilettenpapier",
+      "quantity": "versch. Sorten, je 42 St.-Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/3285069/51295561-11_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.29
+    },
+    {
+      "id": "rewe_marxheim-8357002",
+      "name": "Arla Buko Der Sahnige",
+      "quantity": "Frischkäse, je 200-g-Becher, (1 kg = 4,40 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8357002/30003500-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.88
+    },
+    {
+      "id": "rewe_marxheim-416754",
+      "name": "Mumm Jahrgangssekt",
+      "quantity": "versch. Sorten, je 0,75-l-Fl., (1 l = 4,92 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0416754/31069961-58_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.69
+    },
+    {
+      "id": "rewe_marxheim-26109",
+      "name": "Coca-Cola",
+      "quantity": "versch. Sorten, teilw. koffeinhaltig, je 1,25-l-Fl., (1 l = 0,79 €), zzgl. 0,25 € Pfand",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/0026109/29087985-46_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-4203860",
+      "name": "Bonduelle Goldmais",
+      "quantity": "je 300-g-Dose, (1 kg = 3,89 €), 285 g Abtropfgewicht",
+      "image": "https://img.rewe-static.de/Rewe53_2026/4203860/23927977-85_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.11
+    },
+    {
+      "id": "rewe_marxheim-4277902",
+      "name": "Reinert Schinken Nuggetz",
+      "quantity": "herzhaft oder extra mager, je 150-g-Pckg., (1 kg = 13,27 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/4277902/2343970-29_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-2201429",
+      "name": "Red Bull Energy Drink",
+      "quantity": "versch. Sorten, koffeinhaltig, je 0,25-l-Dose, (1 l = 3,96 €), zzgl. 0,25 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2201429/3209700-68_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-8023768",
+      "name": "Ben & Jerry’s Ice Cream",
+      "quantity": "Half Baked, je 465-ml-Becher, (1 l = 7,08 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8023768/30597573-42_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.29
+    },
+    {
+      "id": "rewe_marxheim-7237059",
+      "name": "Lorenz Naturals",
+      "quantity": "Rosmarin, je 95-g-Btl., (1 kg = 15,68 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7237059/27877795-44_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-5401631",
+      "name": "Mövenpick Kaffee",
+      "quantity": "gemahlener Bohnenkaffee, je 500-g-Pckg., (1 kg = 10,98 €)",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/5401631/6640400-102_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 5.49
+    },
+    {
+      "id": "rewe_marxheim-8936874",
+      "name": "Alpro Soja",
+      "quantity": "versch. Sorten, je 400-g-Becher, (1 kg = 4,48 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8936874/39489332-33_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-8335917",
+      "name": "Bergader Almzeit oder Bavaria blu",
+      "quantity": "Weichkäse, versch. Sorten, je 175-g-Pckg., (1 kg = 11,37 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8335917/29698683-14_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-1955523",
+      "name": "Wiltmann Salami",
+      "quantity": "versch. Sorten, je 80-g-Pckg., (1 kg = 17,38 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1955523/31568505-27_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.39
+    },
+    {
+      "id": "rewe_marxheim-9454040",
+      "name": "Spee Color Gel",
+      "quantity": "je 20 WL-Fl., (1 WL = 0,17 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9454040/53983261-19_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.49
+    },
+    {
+      "id": "rewe_marxheim-88260",
+      "name": "Jim Beam Bourbon Whiskey & Cola oder Suntory -196 Vodka Lemon",
+      "quantity": "koffeinhaltig, 10% Vol., je 0,33-l-Dose, (1 l = 6,03 €), zzgl. 0,25 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0088260/3057680-70_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-493135",
+      "name": "True Fruits Smoothie",
+      "quantity": "versch. Sorten, je 750-ml-Fl., (1 l = 4,92 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0493135/11753640-34_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.69
+    },
+    {
+      "id": "rewe_marxheim-6720617",
+      "name": "McCain Golden Longs",
+      "quantity": "tiefgefroren, je 1000-g-Btl.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/6720617/1220350-95_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-7303287",
+      "name": "Zott Sahne Joghurt",
+      "quantity": "versch. Sorten, je 140-g-Becher, (1 kg = 3,14 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7303287/51939914-29_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.44
+    },
+    {
+      "id": "rewe_marxheim-8925470",
+      "name": "Delverde Pasta",
+      "quantity": "versch. Ausformungen, je 500-g-Pckg., (1 kg = 1,50 €)",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/8925470/33309163-52_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.75
+    },
+    {
+      "id": "rewe_marxheim-9431725",
+      "name": "Chio Tortillas",
+      "quantity": "Paprika Wild, je 110-g-Btl., (1 kg = 8,00 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9431725/56343730-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.88
+    },
+    {
+      "id": "rewe_marxheim-3014601",
+      "name": "Speisekartoffeln »Raclette«",
+      "quantity": "Kocheigenschaft: festkochend, Sorte: siehe Etikett, Qualität I, je 1,5-kg-Btl., (1 kg = 1,06 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/3014601/33066527-12_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.59
+    },
+    {
+      "id": "rewe_marxheim-9865899",
+      "name": "Wiesenhof Geflügel Aufschnitt",
+      "quantity": "versch. Sorten, je 80-g-Pckg., (1 kg = 18,63 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9865899/49204088-26_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-8301565",
+      "name": "Winzer Krems 13 Grüner Veltliner",
+      "quantity": "trocken, je 0,75-l-Fl., (1 l = 5,32 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8301565/1306940-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.99
+    },
+    {
+      "id": "rewe_marxheim-9532845",
+      "name": "Lauchzwiebeln",
+      "quantity": "je Bund",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9532845/31686353-19_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.49
+    },
+    {
+      "id": "rewe_marxheim-9520737",
+      "name": "Gönrgy Energy Drink",
+      "quantity": "versch. Sorten, koffeinhaltig, je 0,5-l-Dose, (1 l = 1,98 €), zzgl. 0,25 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9520737/52153708-14_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-544307",
+      "name": "Zimbo Zwiebelmett",
+      "quantity": "versch. Sorten, je 120-g-Pckg., (1 kg = 12,42 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0544307/5221300-65_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-9881679",
+      "name": "Blattclementinen",
+      "quantity": "Sorte: siehe Etikett, Kl. I, je 750-g-Netz, (1 kg = 2,65 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9881679/24642201-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-2242841",
+      "name": "Berentzen Minis Partybecher",
+      "quantity": "je 27 x 0,02-l-Fl.-Becher, (1 l = 16,65 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2242841/24644735-18_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 8.99
+    },
+    {
+      "id": "rewe_marxheim-8339415",
+      "name": "Lorenz Saltletts Pausen Cracker",
+      "quantity": "je 100-g-Btl., (1 kg = 14,90 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8339415/30177535-52_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-9886539",
+      "name": "Mars Snickers Minis",
+      "quantity": "je 227-g-Pckg., (1 kg = 12,29 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9886539/49006120-12_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.79
+    },
+    {
+      "id": "rewe_marxheim-5760348",
+      "name": "Bonduelle Kidney Bohnen",
+      "quantity": "je 400-g-Dose, (1 kg = 4,44 €), 250 g Abtropfgewicht",
+      "image": "https://img.rewe-static.de/Rewe53_2026/5760348/2212260-84_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.11
+    },
+    {
+      "id": "rewe_marxheim-1051735",
+      "name": "Zitrone",
+      "quantity": "Sorte: siehe Etikett, Kl. I, je St.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1051735/11526440-33_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.59
+    },
+    {
+      "id": "rewe_marxheim-9946679",
+      "name": "Nutella Plant Based",
+      "quantity": "je 350-g-Glas, (1 kg = 8,54 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9946679/45299013-124_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-7174081",
+      "name": "Followfood Thunfisch Filets",
+      "quantity": "in nativem Bio-Olivenöl extra, je 160-g-Dose, (1 kg = 23,25 €), 120 g Abtropfgewicht",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7174081/27282511-49_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.79
+    },
+    {
+      "id": "rewe_marxheim-2666537",
+      "name": "Coppenrath & Wiese Unsere Goldstücke 9 Baguette-Brötchen",
+      "quantity": "tiefgefroren, je 540-g-Btl., (1 kg = 2,76 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2666537/3406600-76_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-715552",
+      "name": "Bergader Bavaria blu Der Würzige",
+      "quantity": "Weichkäse, 70% Fett i.Tr., je 175-g-Pckg., (1 kg = 11,37 €)",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/0715552/5898260-63_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-4542878",
+      "name": "Le Gruyère AOP",
+      "quantity": "Schweizer Hartkäse, mind. 49% Fett i.Tr., je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/4542878/40748788-8_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.49
+    },
+    {
+      "id": "rewe_marxheim-8350435",
+      "name": "Berliner",
+      "quantity": "Mehrfrucht, je 450-g-Pckg., (1 kg = 5,53 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8350435/30337953-26_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.49
+    },
+    {
+      "id": "rewe_marxheim-7350990",
+      "name": "Weißer Riese Megaperls",
+      "quantity": "je 17 WL-Btl., (1 WL = 0,21 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7350990/54028199-3_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.49
+    },
+    {
+      "id": "rewe_marxheim-2409872",
+      "name": "Chio Ready Made Popcorn",
+      "quantity": "Süß, je 120-g-Btl., (1 kg = 7,33 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2409872/23944242-88_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.88
+    },
+    {
+      "id": "rewe_marxheim-7671806",
+      "name": "Le Rustique Raclette Classique",
+      "quantity": "frz. Schnittkäse, je 400-g-Pckg., (1 kg = 11,10 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7671806/31863585-25_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 4.44
+    },
+    {
+      "id": "rewe_marxheim-2073876",
+      "name": "Le Rustique Raclette ohne Rinde",
+      "quantity": "frz. Schnittkäse, je 360-g-Pckg., (1 kg = 12,33 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2073876/47786067-11_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 4.44
+    },
+    {
+      "id": "rewe_marxheim-7925869",
+      "name": "Fa Duschgel",
+      "quantity": "versch. Sorten, je 250-ml-Fl., (1 l = 4,76 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7925869/37393262-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.19
+    },
+    {
+      "id": "rewe_marxheim-2008989",
+      "name": "Heineken Premium Beer",
+      "quantity": "je 20 x 0,4 / 28 x 0,25-l-Fl.-Kasten, (1 l = 2,00 € / 2,28 €), zzgl. 3,10 € / 3,74 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2008989/22134687-51_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 15.99
+    },
+    {
+      "id": "rewe_marxheim-5599768",
+      "name": "McCain 1-2-3 Frites Original",
+      "quantity": "tiefgefroren, je 1500-g-Btl., (1 kg = 1,99 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/5599768/1220360-456_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-1378316",
+      "name": "Römersalat",
+      "quantity": "»Extra fein«, Kl. I, je 4 St.-Pckg.",
+      "image": "https://img.rewe-static.de/REWE_APP53_2026/1378316/26539138-5_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-3738213",
+      "name": "Bio Avocado",
+      "quantity": "»Hass«, Ursprung: siehe Etikett, Kl. II, je St.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/3738213/33086431-20_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.29
+    },
+    {
+      "id": "rewe_marxheim-7675065",
+      "name": "Fairmast Frisches Hähnchen-Brustfilet",
+      "quantity": "natur, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7675065/42057414-3_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-8687410",
+      "name": "Süße Speisezwiebeln",
+      "quantity": "Kl. I, je 1 kg",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8687410/34992116-7_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.49
+    },
+    {
+      "id": "rewe_marxheim-282529",
+      "name": "Bio Suppengrün",
+      "quantity": "Kl. I, je 400-g-Pckg., (1 kg = 4,48 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0282529/31671385-3_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-8910974",
+      "name": "Frischkäse- zubereitung",
+      "quantity": "mit Datteln, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8910974/39137157-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-3369943",
+      "name": "Kohlrabi",
+      "quantity": "Kl. I, je St.",
+      "image": "https://img.rewe-static.de/REWE_APP53_2026/3369943/34637860-6_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.55
+    },
+    {
+      "id": "rewe_marxheim-8531715",
+      "name": "Schweine-Lachsbraten",
+      "quantity": "ohne Knochen, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8531715/39481146-6_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.69
+    },
+    {
+      "id": "rewe_marxheim-8258157",
+      "name": "Entrecôte",
+      "quantity": "vom Jungbullen, zart und saftig, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8258157/28892417-5_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-2711732",
+      "name": "Rote Bete",
+      "quantity": "Kl. I, je 1 kg",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2711732/11526510-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-8388230",
+      "name": "Erdbeeren",
+      "quantity": "Kl. I, je 250-g-Schale, (1 kg = 7,96 €)",
+      "image": "https://img.rewe-static.de/REWE_APP53_2026/8388230/28138435-79_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-2078335",
+      "name": "Strähl Raclette",
+      "quantity": "Schweizer halbf. Schnittkäse, 45% Fett i.Tr., je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2078335/37633563-5_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.29
+    },
+    {
+      "id": "rewe_marxheim-2258707",
+      "name": "Ahle Stracke",
+      "quantity": "je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2258707/24969968-9_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.19
+    },
+    {
+      "id": "rewe_marxheim-9529761",
+      "name": "Galiamelone",
+      "quantity": "Kl. I, je 1 kg",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9529761/11348380-36_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-8941504",
+      "name": "Frische Minze",
+      "quantity": "je 25-g-Pckg., (1 kg = 27,60 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8941504/50592612-11_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.69
+    },
+    {
+      "id": "rewe_marxheim-9501696",
+      "name": "Salatmischung",
+      "quantity": "je 125-g-Schale, (1 kg = 8,88 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9501696/59205746-4_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.11
+    },
+    {
+      "id": "rewe_marxheim-6958990",
+      "name": "Südtiroler Merano Speck",
+      "quantity": "je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/6958990/31225048-5_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.29
+    },
+    {
+      "id": "rewe_marxheim-8854096",
+      "name": "Rote Tafeläpfel",
+      "quantity": "Sorte: siehe Etikett, Kl. I, je 1-kg-Schale",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8854096/30888509-38_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-7794440",
+      "name": "Dicke Schweine-Rippe",
+      "quantity": "am Stück oder in Scheiben, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7794440/41864964-9_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.49
+    },
+    {
+      "id": "rewe_marxheim-9447837",
+      "name": "Eidmann Kräuterschinken",
+      "quantity": "je Je",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9447837/56603452-13_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-9581752",
+      "name": "Putenbrust",
+      "quantity": "natur, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9581752/52892962-14_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-7003709",
+      "name": "Limetten",
+      "quantity": "Ursprung und Sorte: siehe Etikett, Kl. I, je 4 St.-Schale",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7003709/56177798-3_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.19
+    },
+    {
+      "id": "rewe_marxheim-101339",
+      "name": "Granatapfel",
+      "quantity": "Kl. I, je St.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0101339/20716252-7_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.39
+    },
+    {
+      "id": "rewe_marxheim-8526981",
+      "name": "Schweine-Schnitzel, -Braten oder -Gulasch",
+      "quantity": "aus dem Schinken, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8526981/38310889-2_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.69
+    },
+    {
+      "id": "rewe_marxheim-7090785",
+      "name": "Staudensellerie",
+      "quantity": "Kl. I, je St.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7090785/12462690-12_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-7014796",
+      "name": "Irische Lamm-Hüfte",
+      "quantity": "je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7014796/26661937-12_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.99
+    },
+    {
+      "id": "rewe_marxheim-2969482",
+      "name": "Kalbs-Tafelspitz",
+      "quantity": "je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2969482/25598705-16_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-7412355",
+      "name": "Helle Tafeltrauben",
+      "quantity": "Sorte: siehe Etikett, Kl. I, je 500-g-Schale, (1 kg = 3,78 €)",
+      "image": "https://img.rewe-static.de/REWE_APP53_2026/7412355/35757466-41_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.89
+    },
+    {
+      "id": "rewe_marxheim-8051983",
+      "name": "Tomahawk-Steak",
+      "quantity": "vom Jungbullen, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8051983/49176824-8_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.22
+    },
+    {
+      "id": "rewe_marxheim-9053013",
+      "name": "Orangen",
+      "quantity": "Sorte: siehe Etikett, Kl. I, je 1 kg",
+      "image": "https://img.rewe-static.de/REWE_APP53_2026/9053013/34573407-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.29
+    },
+    {
+      "id": "rewe_marxheim-1309751",
+      "name": "El Pozo Chorizo extra pikante",
+      "quantity": "je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1309751/57395989-9_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.59
+    },
+    {
+      "id": "rewe_marxheim-5408539",
+      "name": "Kinder Milchschnitte",
+      "quantity": "je 5 x 28-g-Pckg., (1 kg = 9,93 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/5408539/3295160-69_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.39
+    },
+    {
+      "id": "rewe_marxheim-3266302",
+      "name": "Krone Schottischer Räucherlachs",
+      "quantity": "je 100-g-Pckg., (1 kg = 35,90 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/3266302/30182531-24_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.59
+    },
+    {
+      "id": "rewe_marxheim-4599071",
+      "name": "Chaumes oder Saint Albray Classic",
+      "quantity": "frz. Weichkäse, versch. Sorten, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/4599071/33106896-11_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-1165623",
+      "name": "Abraham »Leichter Genuss« Rohschinken",
+      "quantity": "3% Fett, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1165623/43026708-7_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-8597384",
+      "name": "Alpro Hafer Drink",
+      "quantity": "versch. Sorten, je 1-l-Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8597384/41571446-29_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-8387221",
+      "name": "Bettine Ziegenkäse Natur",
+      "quantity": "holl. Frischkäse, mind. 48% Fett i.Tr., je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8387221/32441575-6_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.89
+    },
+    {
+      "id": "rewe_marxheim-9876354",
+      "name": "Zott Zottarella",
+      "quantity": "je 330-g-Btl., (1 kg = 9,95 €), 200 g Abtropfgewicht",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9876354/48329343-39_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-1464289",
+      "name": "Kerrygold Extra Ungesalzen",
+      "quantity": "je 400-g-Becher, (1 kg = 5,73 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1464289/21333031-73_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.29
+    },
+    {
+      "id": "rewe_marxheim-8673285",
+      "name": "Meine Lieblinge Bio-Graved Lachs oder Bio-Lachs",
+      "quantity": "je 80-g-Pckg., (1 kg = 46,13 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8673285/34449061-27_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.69
+    },
+    {
+      "id": "rewe_marxheim-7359184",
+      "name": "Zimbo Pastrami mit Steakpfeffer",
+      "quantity": "je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7359184/55359016-25_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.49
+    },
+    {
+      "id": "rewe_marxheim-9606276",
+      "name": "Arla Buko Natur",
+      "quantity": "cremig mild, je 150-g-Pckg., (1 kg = 5,87 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9606276/54766664-16_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.88
+    },
+    {
+      "id": "rewe_marxheim-8583362",
+      "name": "REWE Bio + vegan Räuchertofu",
+      "quantity": "je 2 x 175-g-Pckg., (1 kg = 5,11 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8583362/33782951-46_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-7179702",
+      "name": "Ehrmann Grand Dessert",
+      "quantity": "versch. Sorten, je 190-g-Becher, (1 kg = 2,58 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7179702/27446555-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.49
+    },
+    {
+      "id": "rewe_marxheim-7747165",
+      "name": "Becel Gold oder Classic",
+      "quantity": "je 225-g-Becher, (1 kg = 5,73 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7747165/56986993-25_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.29
+    },
+    {
+      "id": "rewe_marxheim-324059",
+      "name": "Steinhaus Bergische Salami",
+      "quantity": "je 400-g-Pckg., (1 kg = 8,98 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0324059/2359810-20_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.59
+    },
+    {
+      "id": "rewe_marxheim-8858962",
+      "name": "Violife Greek white",
+      "quantity": "Block, je 172-g-Pckg., (1 kg = 13,27 €), 150 g Abtropfgewicht",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8858962/37292484-24_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-6173233",
+      "name": "Müllers Deutsches Corned Beef",
+      "quantity": "rein Rind, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/6173233/25163382-12_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.69
+    },
+    {
+      "id": "rewe_marxheim-9366541",
+      "name": "Schweine-Kamm oder -Stielrippchen",
+      "quantity": "je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9366541/58416467-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-2755916",
+      "name": "Gutfried Veggie Fleischwurst",
+      "quantity": "je 200-g-Pckg., (1 kg = 12,45 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2755916/27259590-21_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.49
+    },
+    {
+      "id": "rewe_marxheim-7618793",
+      "name": "Grasmehr Die Rippchen vom Hessischen Landschwein",
+      "quantity": "versch. Sorten, SB-verpackt, je 1 kg",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7618793/47446485-13_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 12.99
+    },
+    {
+      "id": "rewe_marxheim-280088",
+      "name": "Reinert Klosterschinken",
+      "quantity": "je 100 g",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/0280088/1210820-17_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-2147385",
+      "name": "Käserebellen Heublumen Rebell",
+      "quantity": "Schnittkäse, mind. 50% Fett i.Tr., je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2147385/28836914-9_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-9067453",
+      "name": "Bauer Der Große Bauer",
+      "quantity": "Stracciatella, je 225-g-Becher, (1 kg = 1,96 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9067453/42797172-12_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.44
+    },
+    {
+      "id": "rewe_marxheim-822183",
+      "name": "Kinder Pingui",
+      "quantity": "je 4 x 30-g-Pckg., (1 kg = 11,58 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0822183/27447218-24_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.39
+    },
+    {
+      "id": "rewe_marxheim-9485411",
+      "name": "Butcher’s Barbecue Single Beef Rib",
+      "quantity": "je 430-g-Pckg., (1 kg = 18,58 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9485411/56946376-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 7.99
+    },
+    {
+      "id": "rewe_marxheim-7905813",
+      "name": "REWE Bio pflanzlich Tofu natur",
+      "quantity": "je 2 x 200-g-Pckg., (1 kg = 4,48 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7905813/53621133-15_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-2559080",
+      "name": "Bauer Der Große Bauer",
+      "quantity": "Erdbeere, je 250-g-Becher, (1 kg = 1,76 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2559080/814520-412_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.44
+    },
+    {
+      "id": "rewe_marxheim-2098340",
+      "name": "Kasseler Lachs",
+      "quantity": "am Stück, je 800-g-Pckg., (1 kg = 9,99 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2098340/23749645-44_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 7.99
+    },
+    {
+      "id": "rewe_marxheim-6823467",
+      "name": "Block House Brot",
+      "quantity": "Knoblauch, je 250-g-Pckg., (1 kg = 7,96 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/6823467/3415960-46_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-1284983",
+      "name": "Schiller Knoblauchsalami",
+      "quantity": "»Zehe«, je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1284983/3737590-17_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-7314635",
+      "name": "Nescafé Concentrate",
+      "quantity": "Vanilla, koffeinhaltig, je 500-ml-Fl., (1 l = 8,88 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7314635/54446139-16_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 4.44
+    },
+    {
+      "id": "rewe_marxheim-8963414",
+      "name": "Chicken Nuggets",
+      "quantity": "je 1000-g-Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8963414/40334234-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 5.99
+    },
+    {
+      "id": "rewe_marxheim-9923724",
+      "name": "Butcherʼs Barbecue Hähnchen-Minuten-Schnitzel",
+      "quantity": "in versch. Marinaden, SB-verpackt, je 1 kg",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9923724/48426319-19_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 11.99
+    },
+    {
+      "id": "rewe_marxheim-8819337",
+      "name": "Schweine-Schnitzel",
+      "quantity": "aus dem Schinken, XXL Family Pack, je 1000-g-Pckg.",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/8819337/57003754-18_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 8.99
+    },
+    {
+      "id": "rewe_marxheim-8736116",
+      "name": "Butcher’s Wagyu Beef Burger Patties",
+      "quantity": "je 230-g-Pckg., (1 kg = 21,70 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8736116/35959929-13_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 4.99
+    },
+    {
+      "id": "rewe_marxheim-9321340",
+      "name": "Butcher’s Smash Burger Patties",
+      "quantity": "je 400-g-Pckg., (1 kg = 14,98 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9321340/55515910-34_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 5.99
+    },
+    {
+      "id": "rewe_marxheim-8695356",
+      "name": "Homann Kartoffel- oder Nudelsalat",
+      "quantity": "je 400-g-Pckg., (1 kg = 4,48 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8695356/34937195-36_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-7322583",
+      "name": "Butcher's Crispy Chicken Burger Patties",
+      "quantity": "je 200-g-Pckg., (1 kg = 9,95 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7322583/55312906-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-9929536",
+      "name": "REWE Beste Wahl Garnelen",
+      "quantity": "versch. Sorten, je 100-g-Pckg., (1 kg = 15,90 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9929536/56813176-7_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.59
+    },
+    {
+      "id": "rewe_marxheim-7370182",
+      "name": "Frosta High Protein Hähnchen mit Reis & Brokkoli",
+      "quantity": "tiefgefroren, je 500-g-Btl., (1 kg = 8,88 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7370182/56176014-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 4.44
+    },
+    {
+      "id": "rewe_marxheim-560931",
+      "name": "Block House American Burger",
+      "quantity": "tiefgefroren, je 4 x 125-g-Pckg., (1 kg = 15,98 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0560931/28787638-16_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 7.99
+    },
+    {
+      "id": "rewe_marxheim-3313689",
+      "name": "Wilhelm Brandenburg Gulaschsuppe",
+      "quantity": "je 500-g-Pckg., (1 kg = 6,66 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/3313689/28878754-26_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.33
+    },
+    {
+      "id": "rewe_marxheim-7396458",
+      "name": "Ben & Jerry’s Ice Cream Sticks",
+      "quantity": "Cookie Dough, je 260-ml-Pckg., (1 l = 12,65 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7396458/57712322-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.29
+    },
+    {
+      "id": "rewe_marxheim-2926149",
+      "name": "Sweet Ananas Würfel",
+      "quantity": "je 200-g-Schale, (1 kg = 8,95 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2926149/25598712-25_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-7351132",
+      "name": "REWE Beste Wahl Oliven Trio",
+      "quantity": "je 300-g-Schale, (1 kg = 9,97 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7351132/56623006-20_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-9426708",
+      "name": "Butcher’s Tomahawk Steak",
+      "quantity": "vom Rind, SB-verpackt, je 1 kg",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9426708/58165426-20_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 29.99
+    },
+    {
+      "id": "rewe_marxheim-8174748",
+      "name": "Segafredo Caffè Crema",
+      "quantity": "Classico, ganze Bohnen, je 1000-g-Btl.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8174748/29250407-14_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 11.99
+    },
+    {
+      "id": "rewe_marxheim-9901395",
+      "name": "Obstsalat Classic",
+      "quantity": "je 500-g-Schale, (1 kg = 7,98 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9901395/48773812-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.99
+    },
+    {
+      "id": "rewe_marxheim-7257960",
+      "name": "REWE Beste Wahl Salat Winter Edition",
+      "quantity": "je 120-g-Btl., (1 kg = 8,25 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7257960/28573924-38_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-3315398",
+      "name": "Wilhelm Brandenburg Grünkohl-Eintopf",
+      "quantity": "je 750-g-Pckg., (1 kg = 4,44 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/3315398/3793260-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.33
+    },
+    {
+      "id": "rewe_marxheim-2311924",
+      "name": "Zott Cheese Tiger Original",
+      "quantity": "je 84-g-Pckg., (1 kg = 23,69 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2311924/23573450-30_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-5309239",
+      "name": "Steinhaus Krustenbraten",
+      "quantity": "je 100 g",
+      "image": "https://img.rewe-static.de/Rewe53_2026/5309239/32884061-26_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-560932",
+      "name": "Block House Block Burger",
+      "quantity": "tiefgefroren, je 2 x 200-g-Pckg., (1 kg = 19,98 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0560932/23016939-15_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 7.99
+    },
+    {
+      "id": "rewe_marxheim-7636594",
+      "name": "REWE Beste Wahl Hummus",
+      "quantity": "versch. Sorten, je 200-g-Schale, (1 kg = 6,45 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7636594/50744980-6_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.29
+    },
+    {
+      "id": "rewe_marxheim-2466474",
+      "name": "Kerrygold Cheddar herzhaft",
+      "quantity": "irischer Hartkäse, 50% Fett i.Tr., je 100 g",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/2466474/23996821-8_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.29
+    },
+    {
+      "id": "rewe_marxheim-9478178",
+      "name": "Frosta à la Carte Wildlachs & Garnelen",
+      "quantity": "tiefgefroren, je 450-g-Btl., (1 kg = 9,87 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9478178/54378156-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 4.44
+    },
+    {
+      "id": "rewe_marxheim-7648597",
+      "name": "REWE Beste Wahl pflanzlich Nuggets",
+      "quantity": "vegan, tiefgefroren, je 300-g-Pckg., (1 kg = 5,30 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7648597/41578284-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.59
+    },
+    {
+      "id": "rewe_marxheim-9468062",
+      "name": "Starbucks House Blend",
+      "quantity": "Lungo, je 52-g-Pckg., (1 kg = 70,96 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9468062/58118890-5_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.69
+    },
+    {
+      "id": "rewe_marxheim-9392565",
+      "name": "Schweinefilet",
+      "quantity": "schonend gegart, versch. Sorten, je 700-g-Pckg., (1 kg = 12,84 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9392565/57913902-13_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 8.99
+    },
+    {
+      "id": "rewe_marxheim-9009074",
+      "name": "REWE Beste Wahl Guacamole",
+      "quantity": "versch. Sorten, je 200-g-Pckg., (1 kg = 9,45 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9009074/53914885-14_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.89
+    },
+    {
+      "id": "rewe_marxheim-3799891",
+      "name": "Dextro Energy",
+      "quantity": "versch. Sorten, je 138-g-Pckg., (1 kg = 14,42 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/3799891/1156190-29_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-2748629",
+      "name": "Nestlé Choco Crossies",
+      "quantity": "je 150-g-Pckg., (1 kg = 13,27 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2748629/24898099-50_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-7309983",
+      "name": "Dooti",
+      "quantity": "versch. Sorten, je St.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7309983/53473920-16_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.59
+    },
+    {
+      "id": "rewe_marxheim-8273841",
+      "name": "REWE Beste Wahl Hot Dog Rolls",
+      "quantity": "Brioche, je 270-g-Pckg., (1 kg = 7,37 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8273841/29260636-17_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-2374370",
+      "name": "Maryland Snack Nüsse Pur",
+      "quantity": "ungesalzen, je 275-g-Dose, (1 kg = 10,51 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2374370/28492682-40_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.89
+    },
+    {
+      "id": "rewe_marxheim-7027652",
+      "name": "Baguette",
+      "quantity": "je 330-g-St., (1 kg = 2,70 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7027652/22200968-23_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.89
+    },
+    {
+      "id": "rewe_marxheim-7258547",
+      "name": "Börekstangen",
+      "quantity": "Strudelteigrolle, gefüllt mit Rinderhackfleisch, je St.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7258547/27797538-5_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.79
+    },
+    {
+      "id": "rewe_marxheim-8965649",
+      "name": "Amicelli",
+      "quantity": "je 200-g-Pckg., (1 kg = 14,95 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8965649/41127964-34_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-9466804",
+      "name": "Treets Peanuts Vegan",
+      "quantity": "je 200-g-Btl., (1 kg = 9,95 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9466804/54516769-17_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-8650332",
+      "name": "Max Premium Pistazienkerne",
+      "quantity": "geröstet & gesalzen, je 150-g-Dose, (1 kg = 33,27 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8650332/34681914-11_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 4.99
+    },
+    {
+      "id": "rewe_marxheim-7300081",
+      "name": "Ricola Bonbons",
+      "quantity": "versch. Sorten, je 75-g-Btl., (1 kg = 23,87 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7300081/52369971-12_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.79
+    },
+    {
+      "id": "rewe_marxheim-7932891",
+      "name": "Knorr Pasta Pot",
+      "quantity": "Brokkoli & Käse, je 62-g-Becher, (1 kg = 15,97 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7932891/34252403-52_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-9481755",
+      "name": "Develey Myo Aioli oder Gourmet Mayonnaise",
+      "quantity": "je 235-ml-Fl., (1 l = 7,19 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9481755/54336933-8_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.69
+    },
+    {
+      "id": "rewe_marxheim-1052411",
+      "name": "Thomy Reines Sonnenblumenöl",
+      "quantity": "reich an Vitamin E, je 750-ml-Fl., (1 l = 2,96 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1052411/3934150-114_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.22
+    },
+    {
+      "id": "rewe_marxheim-6809405",
+      "name": "Erasco Eintopf",
+      "quantity": "versch. Sorten, je 400-g-Dose, (1 kg = 3,73 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/6809405/2231660-70_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-9445311",
+      "name": "DeBeukelaer Prinzen Rolle Minis Schoko",
+      "quantity": "je 187,5-g-Pckg., (1 kg = 8,48 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9445311/57201612-8_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.59
+    },
+    {
+      "id": "rewe_marxheim-664880",
+      "name": "Nissin Demae Ramen Instant Nudelsuppe",
+      "quantity": "versch. Sorten, je 100-g-Btl., (1 kg = 6,90 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0664880/2442010-91_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.69
+    },
+    {
+      "id": "rewe_marxheim-7710574",
+      "name": "Starbucks Kaffeekapseln Smooth Caramel",
+      "quantity": "je 51-g-Pckg., (1 kg = 72,35 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7710574/58093826-9_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.69
+    },
+    {
+      "id": "rewe_marxheim-215147",
+      "name": "Tuc Cracker",
+      "quantity": "versch. Sorten, je 100-g-Pckg., (1 kg = 8,90 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0215147/1197720-56_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.89
+    },
+    {
+      "id": "rewe_marxheim-205605",
+      "name": "Storck Toffifee",
+      "quantity": "versch. Sorten, je 125-g-Pckg., (1 kg = 7,92 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0205605/41299371-27_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-7359526",
+      "name": "REWE Bio Naturland Ciabatta",
+      "quantity": "je 250-g-St., (1 kg = 5,16 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7359526/55677602-13_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.29
+    },
+    {
+      "id": "rewe_marxheim-7941988",
+      "name": "Heimatgut Bio Popcorn",
+      "quantity": "salzig, je 60-g-Btl., (1 kg = 23,17 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7941988/41733309-39_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.39
+    },
+    {
+      "id": "rewe_marxheim-7298261",
+      "name": "Mondamin Lieblings-Grießbrei",
+      "quantity": "je 89-g-Btl., (1 kg = 11,12 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7298261/54025359-13_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-7738981",
+      "name": "Fonzies Mais-Snack mit Käse",
+      "quantity": "je 100-g-Btl., (1 kg = 12,90 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7738981/37775411-6_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.29
+    },
+    {
+      "id": "rewe_marxheim-9482836",
+      "name": "Edle Tropfen Whisky Club",
+      "quantity": "je 100-g-Pckg., (1 kg = 19,90 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9482836/57497322-14_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-7693332",
+      "name": "Lorenz Erdnuß Locken",
+      "quantity": "Classic, je 175-g-Btl., (1 kg = 5,66 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7693332/39133906-26_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-8165760",
+      "name": "Knorr Gemüse Bouillon",
+      "quantity": "ausreichend für 7 Liter, je 1-gl-as",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8165760/46810958-44_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-1410681",
+      "name": "Laugenbrezel mit Käse",
+      "quantity": "je St.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1410681/28019233-5_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.79
+    },
+    {
+      "id": "rewe_marxheim-8647444",
+      "name": "Knorr Sauce Pur",
+      "quantity": "Sauce zu Braten, je 4 x 28-g-Pckg., (1 kg = 13,30 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8647444/34372322-57_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.49
+    },
+    {
+      "id": "rewe_marxheim-9533053",
+      "name": "Mondamin Lieblings-Milchreis",
+      "quantity": "je 125-g-Btl., (1 kg = 7,92 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9533053/54025370-14_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-540331",
+      "name": "Mangaroca Batida de Coco",
+      "quantity": "16% Vol., je 0,7-l-Fl., (1 l = 11,41 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0540331/966160-367_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 7.99
+    },
+    {
+      "id": "rewe_marxheim-1179404",
+      "name": "Max Premium Pistazien",
+      "quantity": "geröstet & gesalzen, je 225-g-Dose, (1 kg = 22,18 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1179404/25991423-28_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 4.99
+    },
+    {
+      "id": "rewe_marxheim-8008114",
+      "name": "Paulaner Münchner Hell",
+      "quantity": "je 20 x 0,5-l-Fl.-Kasten, (1 l = 1,50 €), zzgl. 3,10 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8008114/32422396-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 14.99
+    },
+    {
+      "id": "rewe_marxheim-8270630",
+      "name": "Heimatgut Bio Popcorn",
+      "quantity": "süß, je 90-g-Btl., (1 kg = 15,44 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8270630/31812298-23_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.39
+    },
+    {
+      "id": "rewe_marxheim-199257",
+      "name": "Jim Beam Kentucky Straight Bourbon Whiskey",
+      "quantity": "40% Vol., je 0,7-l-Fl., (1 l = 14,27 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0199257/883030-428_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 9.99
+    },
+    {
+      "id": "rewe_marxheim-7196860",
+      "name": "REWE Beste Wahl Marshmallows",
+      "quantity": "je 300-g-Btl., (1 kg = 4,63 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7196860/27566591-12_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.39
+    },
+    {
+      "id": "rewe_marxheim-7801948",
+      "name": "Ritter Sport Alpenmilch",
+      "quantity": "je 250-g-Tafel, (1 kg = 11,96 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7801948/36741515-24_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-1939015",
+      "name": "REWE Beste Wahl Käsebällchen",
+      "quantity": "je 175-g-Btl., (1 kg = 6,80 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1939015/21669307-55_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.19
+    },
+    {
+      "id": "rewe_marxheim-8033011",
+      "name": "REWE Beste Wahl Beer Style oder Bar Style Erdnuss Mix",
+      "quantity": "je 120-g-Pckg., (1 kg = 11,58 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8033011/31544927-26_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.39
+    },
+    {
+      "id": "rewe_marxheim-4669606",
+      "name": "Franziskaner Weißbier",
+      "quantity": "versch. Sorten, je 20 x 0,5-l-Fl.-Kasten, (1 l = 1,40 €), zzgl. 3,10 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/4669606/58001318-11_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 13.99
+    },
+    {
+      "id": "rewe_marxheim-7362646",
+      "name": "Maryland Snack Nüsse",
+      "quantity": "Sour Cream & Onion Style, je 250-g-Dose, (1 kg = 11,56 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7362646/56045384-19_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.89
+    },
+    {
+      "id": "rewe_marxheim-5484197",
+      "name": "Fürst von Metternich Riesling Sekt",
+      "quantity": "je 0,2-l-Fl., (1 l = 9,95 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/5484197/1311500-24_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-16970",
+      "name": "Krombacher Pils",
+      "quantity": "je 0,5-l-Dose, (1 l = 1,58 €), zzgl. 0,25 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0016970/3905330-77_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.79
+    },
+    {
+      "id": "rewe_marxheim-2748626",
+      "name": "Nestlé Choclait Chips",
+      "quantity": "je 115-g-Pckg., (1 kg = 17,30 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2748626/41056703-33_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-475447",
+      "name": "Adelholzener Active O2",
+      "quantity": "versch. Sorten, je 0,75-l-Fl., (1 l = 1,32 €), zzgl. 0,25 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0475447/9415810-65_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-1223984",
+      "name": "Bizzl Apfelschorle oder Limonade¹",
+      "quantity": "versch. Sorten, teilw. koffeinhaltig, je 12 x 1-l-Fl.-Kasten, (1 l = 0,75 €), zzgl. 3,30 € Pfand",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/1223984/2340800-29_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 8.99
+    },
+    {
+      "id": "rewe_marxheim-2775275",
+      "name": "REWE Beste Wahl Wasabi Erdnüsse",
+      "quantity": "je 150-g-Btl., (1 kg = 10,60 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2775275/25272860-27_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.59
+    },
+    {
+      "id": "rewe_marxheim-4665929",
+      "name": "Veltins Pilsener",
+      "quantity": "je 20 x 0,5-l-Fl.-Kasten, (1 l = 1,10 €), zzgl. 3,10 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/4665929/3536800-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 10.99
+    },
+    {
+      "id": "rewe_marxheim-4892976",
+      "name": "Desperados Beer",
+      "quantity": "versch. Sorten, je 4 x 0,33-l-Fl.-Pckg., (1 l = 3,78 €), zzgl. 0,32 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/4892976/2995400-45_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 4.99
+    },
+    {
+      "id": "rewe_marxheim-8844441",
+      "name": "Lorenz NicNac’s",
+      "quantity": "je 110-g-Btl., (1 kg = 9,00 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8844441/37061905-39_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-4547063",
+      "name": "Gorbatschow Wodka Original",
+      "quantity": "37,5% Vol., je 0,7-l-Fl., (1 l = 8,56 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/4547063/30119827-28_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 5.99
+    },
+    {
+      "id": "rewe_marxheim-669938",
+      "name": "Flensburger",
+      "quantity": "versch. Sorten, je 20 x 0,33-l-Fl.-Kasten, (1 l = 1,89 €), zzgl. 4,50 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0669938/1650710-29_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 12.49
+    },
+    {
+      "id": "rewe_marxheim-8043779",
+      "name": "Skyy Vodka",
+      "quantity": "40% Vol., je 0,7-l-Fl., (1 l = 14,27 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8043779/6729520-31_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 9.99
+    },
+    {
+      "id": "rewe_marxheim-2841049",
+      "name": "Reber Mozart Kugeln",
+      "quantity": "je 160-g-Btl., (1 kg = 37,44 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2841049/25426638-58_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 5.99
+    },
+    {
+      "id": "rewe_marxheim-9473776",
+      "name": "DeBeukelaer Prinzen Rolle Taler",
+      "quantity": "je 162-g-Pckg., (1 kg = 9,81 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9473776/55293663-15_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.59
+    },
+    {
+      "id": "rewe_marxheim-3697231",
+      "name": "Beck’s Pils",
+      "quantity": "versch. Sorten, je 20 x 0,5-l-Fl.-Kasten, (1 l = 1,00 €), zzgl. 3,10 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/3697231/2389610-50_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 9.99
+    },
+    {
+      "id": "rewe_marxheim-9602389",
+      "name": "REWE Beste Wahl Creme-Röllchen",
+      "quantity": "je 175-g-Pckg., (1 kg = 9,09 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9602389/52210629-16_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.59
+    },
+    {
+      "id": "rewe_marxheim-2065945",
+      "name": "Kleiner Feigling Original",
+      "quantity": "20% Vol., je 0,5-l-Fl., (1 l = 11,98 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2065945/22363580-9_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 5.99
+    },
+    {
+      "id": "rewe_marxheim-1403832",
+      "name": "Coca-Cola Friendspack",
+      "quantity": "koffeinhaltig, je 10 x 0,33-l-Dosen-Pckg., (1 l = 1,82 €), zzgl. 2,50 € Pfand",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1403832/29087987-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 5.99
+    },
+    {
+      "id": "rewe_marxheim-478443",
+      "name": "Red Bull Energy Drink",
+      "quantity": "versch. Sorten, koffeinhaltig, je 0,25-l-Dose, (1 l = 3,96 €), zzgl. 0,25 € Pfand",
+      "image": "https://img.rewe-static.de/REWE_TZ53_2026/0478443/1247320-80_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-7180885",
+      "name": "Always Slipeinlagen Daily Protect",
+      "quantity": "XL mit Duft, je 40 St.-Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7180885/28597288-31_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.59
+    },
+    {
+      "id": "rewe_marxheim-7059363",
+      "name": "Kleiner Feigling Wodka Feige",
+      "quantity": "20% Vol., je 12 x 0,02-l-Fl.-Pckg., (1 l = 24,96 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7059363/27309730-11_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 5.99
+    },
+    {
+      "id": "rewe_marxheim-9466160",
+      "name": "Glücksklee mit Dekostecker",
+      "quantity": "versch. Sortierungen, im 7cm Topf, je Topf",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9466160/58098369-13_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.59
+    },
+    {
+      "id": "rewe_marxheim-7181218",
+      "name": "Wachsgießen",
+      "quantity": "6 Wachsfiguren inkl. Löffel Deutung auf der Verpackungs- rückseite, je Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7181218/41502009-24_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-5282535",
+      "name": "Kleiner Klopfer Fun Mix",
+      "quantity": "15-20% Vol., je 25 x 0,02-l-Fl.-Pckg., (1 l = 15,98 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/5282535/20722498-28_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 7.99
+    },
+    {
+      "id": "rewe_marxheim-8701573",
+      "name": "Sheba Katzennassfutter Filets",
+      "quantity": "versch. Sorten, je 60-g-Schale, (1 kg = 16,50 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/8701573/35288432-125_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.99
+    },
+    {
+      "id": "rewe_marxheim-2876234",
+      "name": "Always Discreet Inkontinenz-Einlagen",
+      "quantity": "Normal, je 12 St.-Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2876234/42243143-29_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-7180161",
+      "name": "Always Slipeinlagen Daily Fresh",
+      "quantity": "Normal, je 56 St.-Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7180161/42659124-16_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.59
+    },
+    {
+      "id": "rewe_marxheim-2309172",
+      "name": "Sheba Katzennahrung",
+      "quantity": "versch. Sorten, je 85-g-Schale / 85-g-Btl., (1 kg = 5,76 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2309172/49135896-31_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 0.49
+    },
+    {
+      "id": "rewe_marxheim-9801480",
+      "name": "Captain Morgan Spiced Gold",
+      "quantity": "35% Vol. oder Spiced Gold 0,0% alkoholfrei, je 0,7-l-Fl., (1 l = 12,84 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9801480/3448730-49_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 8.99
+    },
+    {
+      "id": "rewe_marxheim-2876242",
+      "name": "Always Discreet Inkontinenz-Einlagen",
+      "quantity": "Long, je 10 St.-Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/2876242/39673358-22_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-9487657",
+      "name": "Head & Shoulders Shampoo 2in1",
+      "quantity": "Classic Clean, je 225-ml-Fl., (1 l = 14,62 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9487657/54383080-9_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.29
+    },
+    {
+      "id": "rewe_marxheim-9432238",
+      "name": "Glücksklee",
+      "quantity": "in passender Keramik, je Topf",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9432238/58098347-12_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.99
+    },
+    {
+      "id": "rewe_marxheim-9383080",
+      "name": "Jumbo Hitster »Battle of Generation«",
+      "quantity": "je Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9383080/56246473-37_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 19.99
+    },
+    {
+      "id": "rewe_marxheim-1510720",
+      "name": "Primel",
+      "quantity": "versch. Farben, große Pflanze, je Topf",
+      "image": "https://img.rewe-static.de/Rewe53_2026/1510720/53961437-17_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.11
+    },
+    {
+      "id": "rewe_marxheim-9419223",
+      "name": "Jumbo Hitster »Flying Mic«",
+      "quantity": "kompatibel mit allen Hitster-Versionen, je Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9419223/56246466-36_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 26.99
+    },
+    {
+      "id": "rewe_marxheim-9851265",
+      "name": "Jugendfeuerwerk »Unicorn Tail«",
+      "quantity": "je Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9851265/50631608-31_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 4.99
+    },
+    {
+      "id": "rewe_marxheim-9361636",
+      "name": "Rosenstrauß »Silvesterknaller«",
+      "quantity": "versch. Farben, mit Schnittblumen­nahrung und passendem Dekostecker »Silvester«, je Bund",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9361636/58124323-11_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.5
+    },
+    {
+      "id": "rewe_marxheim-735018",
+      "name": "Axe Duschgel",
+      "quantity": "versch. Sorten, je 250-ml-Fl., (1 l = 8,88 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0735018/27629411-78_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.22
+    },
+    {
+      "id": "rewe_marxheim-271517",
+      "name": "BIC Megalighter Stabfeuerzeug",
+      "quantity": "nicht nachfüllbar versch. Farben, je Pckg.",
+      "image": "https://img.rewe-static.de/Rewe53_2026/0271517/52386601-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.49
+    },
+    {
+      "id": "rewe_marxheim-7393603",
+      "name": "Perwoll Renew 7 Weichspüler",
+      "quantity": "versch. Sorten, je 780-ml-Fl., (1 l = 4,47 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7393603/57281570-13_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.49
+    },
+    {
+      "id": "rewe_marxheim-7991456",
+      "name": "Glücksklee",
+      "quantity": "in passendem Zinktopf, je Topf",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7991456/58097554-10_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 2.79
+    },
+    {
+      "id": "rewe_marxheim-7238971",
+      "name": "Glücksklee mit Stecker",
+      "quantity": "der Klassiker für Silvester, im 9 cm Topf, je Topf",
+      "image": "https://img.rewe-static.de/Rewe53_2026/7238971/37402916-11_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.99
+    },
+    {
+      "id": "rewe_marxheim-9478681",
+      "name": "Head & Shoulders Shampoo",
+      "quantity": "Classic Clean, je 250-ml-Fl., (1 l = 13,16 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/9478681/54283369-9_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 3.29
+    },
+    {
+      "id": "rewe_marxheim-3184140",
+      "name": "Fructis Shampoo",
+      "quantity": "versch. Sorten, je 250-ml-Fl., (1 l = 7,56 €)",
+      "image": "https://img.rewe-static.de/Rewe53_2026/3184140/26989296-30_digital-image.png?impolicy=s-offers&imwidth=200",
+      "price": 1.89
+    }
+  ]
+}

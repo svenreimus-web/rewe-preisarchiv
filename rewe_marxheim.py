@@ -12,10 +12,11 @@ from crawler_pages import history_observation, upsert_history
 
 STORE='REWE_MARXHEIM'
 MARKET_ID='240254'
-SOURCE='https://www.rewe.de/angebote/hofheim-a-t-marxheim/240254/rewe-markt-ahornstrasse-9/'
+SOURCE='https://www.rewe.de/angebote/hofheim-a-t-marxheim/240254/rewe-ahornstrasse-9/'
 MARKET_PAGE='https://www.rewe.de/marktseite/hofheim-a-t-marxheim/240254/rewe-markt-ahornstrasse-9/'
 TILE_API='https://www.rewe.de/api/frontend-includes'
 OUT=Path('data/offers.json')
+SNAPSHOT=Path('data/rewe-marxheim-verified.json')
 TZ=ZoneInfo('Europe/Berlin')
 MIN_OFFERS=25
 
@@ -161,7 +162,7 @@ def fetch_offers():
     return offers,period
 
 
-def apply_store(data,offers,period,today):
+def apply_store(data,offers,period,today,mode='official_rewe_market_tiles'):
     start,end=period
     if not start<=today.isoformat()<=end:
         raise ValueError('Angebote nicht aktuell')
@@ -182,7 +183,7 @@ def apply_store(data,offers,period,today):
         by_id[pid]=p
     data['products']=list(by_id.values())
     data.setdefault('sources',{})[STORE]=SOURCE
-    data.setdefault('validity',{})[STORE]={'valid_from':start,'valid_until':end,'source':SOURCE,'mode':'official_rewe_market_tiles','checked_at':today.isoformat()}
+    data.setdefault('validity',{})[STORE]={'valid_from':start,'valid_until':end,'source':SOURCE,'mode':mode,'checked_at':today.isoformat() if mode=='official_rewe_market_tiles' else None}
     data.setdefault('last_import_count',{})[STORE]=len(offers)
 
 
@@ -198,6 +199,19 @@ def expire_invalid_store(data,today):
     data.setdefault('last_import_count',{})[STORE]=0
 
 
+def read_verified_snapshot(today,path=SNAPSHOT):
+    # A captured live market list is usable ONLY for its explicitly verified week.
+    # It never supplies prices for later weeks; the workflow still reports live failures.
+    snap=json.loads(path.read_text(encoding='utf-8'))
+    period=(snap['valid_from'],snap['valid_until'])
+    if snap['market_id']!=MARKET_ID or snap['source']!=SOURCE or not period[0]<=today.isoformat()<=period[1]:
+        raise ValueError('Keine aktuell gültige, verifizierte Marktaufnahme')
+    offers=snap['offers']
+    if len(offers)<MIN_OFFERS or any(not item['id'].startswith(STORE.lower()+'-') for item in offers):
+        raise ValueError('Ungültige Marktaufnahme')
+    return offers,period
+
+
 def main():
     data=json.loads(OUT.read_text(encoding='utf-8'))
     before=json.dumps(data,sort_keys=True,ensure_ascii=False)
@@ -209,7 +223,14 @@ def main():
         print('CHECK',STORE,'aktiv',len(offers),'Zeitraum',*period,'Bilder',sum(bool(o['image']) for o in offers),'OK')
     except Exception as exc:
         error=exc
-        expire_invalid_store(data,today)
+        print('Live-Import fehlgeschlagen:',exc)
+        try:
+            offers,period=read_verified_snapshot(today)
+            apply_store(data,offers,period,today,mode='verified_live_snapshot')
+            print('CHECK',STORE,'aktuelle verifizierte Marktaufnahme',len(offers),'Zeitraum',*period)
+        except Exception as fallback_error:
+            print('Keine gültige Marktaufnahme:',fallback_error)
+            expire_invalid_store(data,today)
     counts=data.setdefault('last_import_count',{})
     counts['total']=sum(v for k,v in counts.items() if k!='total' and isinstance(v,int))
     data['active_offer_count']=sum(p.get('active') is True for p in data['products'])
