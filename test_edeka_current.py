@@ -1,6 +1,6 @@
 import unittest
 from unittest.mock import patch
-from datetime import datetime
+from datetime import date
 import edeka_current as e
 import crawler_pages as c
 
@@ -25,6 +25,16 @@ class OfferTests(unittest.TestCase):
         self.assertTrue(all(x['price']==3.59 for x in items))
         with patch.object(e,'require_current'):
             with self.assertRaises(RuntimeError):e.parse_market_html(raw,e.MARKETS['EDEKA_HALLER'])
+
+    def test_failed_import_does_not_advertise_expired_prices(self):
+        data={'validity':{'EDEKA_BUCH':{'valid_from':'2026-12-28','valid_until':'2027-01-02'}},
+              'products':[{'id':'one','store':'EDEKA_BUCH','active':True,'history':[{'date':'2026-12-28','price':2}]}]}
+        e.expire_invalid_store(data,'EDEKA_BUCH',date(2027,1,1))
+        self.assertTrue(data['products'][0]['active'])
+        e.expire_invalid_store(data,'EDEKA_BUCH',date(2027,1,3))
+        self.assertFalse(data['products'][0]['active'])
+        self.assertEqual(len(data['products'][0]['history']),1)
+        self.assertEqual(data['last_import_count']['EDEKA_BUCH'],0)
 
     def test_archive_preserved(self):
         data={'products':[{'id':'rewe-original','store':'REWE','history':[{'date':'2026-12-20','price':1}]},

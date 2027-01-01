@@ -223,6 +223,17 @@ def apply_store(data,store,meta,offers,period,mode,pages=None,image_count=0,sour
  if pages:v['pages']=pages
  data.setdefault('validity',{})[store]=v;data.setdefault('sources',{})[store]=source or meta['pdf'];data.setdefault('last_import_count',{})[store]=len(offers) if current else 0
  return len(offers) if current else 0
+def expire_invalid_store(data,store,today):
+ # If both live sources fail, retain history but never advertise expired prices.
+ v=data.get('validity',{}).get(store,{})
+ try:
+  start=date.fromisoformat(v['valid_from']);end=date.fromisoformat(v['valid_until'])
+  if start<=today<=end:return
+ except (KeyError,ValueError,TypeError):pass
+ for p in data.get('products',[]):
+  if p.get('store')==store:p['active']=False
+ data.setdefault('last_import_count',{})[store]=0
+
 def main():
  data=json.loads(OUT.read_text(encoding='utf-8')) if OUT.exists() else {'products':[]}
  before=json.dumps(data,sort_keys=True,ensure_ascii=False)
@@ -242,6 +253,7 @@ def main():
    if len(active)!=counts[store] or len(active)<25:raise RuntimeError(f'Plausibilitätsprüfung: {len(active)} aktive Angebote')
    print('CHECK',store,'aktiv',len(active),'Zeitraum',*period,'Bilder',image_count,'Quelle',source,'OK')
   except Exception as e:
+   expire_invalid_store(data,store,datetime.now(TZ).date())
    errors.append(f'{store}: {e}')
    print('IMPORT FEHLER',errors[-1])
  data.setdefault('last_import_count',{})['total']=sum(v for k,v in data.get('last_import_count',{}).items() if k!='total' and isinstance(v,int))
