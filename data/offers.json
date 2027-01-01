@@ -4,7 +4,7 @@
     "name": "REWE Vigheshan Gahndi oHG",
     "address": "Industriestraße 40, 65439 Flörsheim-Weilbach"
   },
-  "updated_at": "2027-01-01T18:38:15+01:00",
+  "updated_at": "2027-01-01T18:50:30+01:00",
   "products": [
     {
       "id": "rewe-bonne-maman-weniger-zucker-mehr-frucht-konfiture",
@@ -226114,7 +226114,8 @@
     "GLOBUS": 360,
     "EDEKA_BUCH": 207,
     "EDEKA_HALLER": 257,
-    "total": 1014
+    "total": 1014,
+    "REWE_MARXHEIM": 0
   },
   "sources": {
     "REWE": "https://prospektewoche.de/rewe",
