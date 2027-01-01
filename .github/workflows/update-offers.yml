@@ -7,6 +7,8 @@ on:
       - 'crawler_pages.py'
       - 'edeka_current.py'
       - 'test_edeka_current.py'
+      - 'rewe_marxheim.py'
+      - 'test_rewe_marxheim.py'
       - '.github/workflows/update-offers.yml'
   schedule:
     - cron: '15 4 * * *'
@@ -61,17 +63,19 @@ jobs:
                       changed.update(c.get('modified',[])+c.get('added',[]))
           other=event=='workflow_dispatch' or ('crawler_pages.py' in changed and 'edeka_current.py' not in changed) or any(needs(s) for s in ('REWE','GLOBUS'))
           edeka=event in ('workflow_dispatch','push') or any(needs(s) for s in ('EDEKA_BUCH','EDEKA_HALLER'))
-          print('Aktualisierung REWE/GLOBUS:',other,'EDEKA:',edeka,'aktive Produkte:',dict(counts))
+          mx=event in ('workflow_dispatch','push') or needs('REWE_MARXHEIM') or (periods.get('REWE_MARXHEIM') or {}).get('checked_at')!=today.isoformat()
+          print('Aktualisierung REWE/GLOBUS:',other,'EDEKA:',edeka,'Marxheim:',mx,'aktive Produkte:',dict(counts))
           with open(os.environ['GITHUB_OUTPUT'],'a',encoding='utf-8') as f:
               f.write(f'other={str(other).lower()}\n')
               f.write(f'edeka={str(edeka).lower()}\n')
+              f.write(f'marxheim={str(mx).lower()}\n')
           PY
       - name: Abhängigkeiten installieren
-        if: steps.gate.outputs.other == 'true' || steps.gate.outputs.edeka == 'true'
+        if: steps.gate.outputs.other == 'true' || steps.gate.outputs.edeka == 'true' || steps.gate.outputs.marxheim == 'true'
         run: pip install requests beautifulsoup4 lxml pypdf fonttools pymupdf pillow
       - name: Regressionstests
-        if: steps.gate.outputs.other == 'true' || steps.gate.outputs.edeka == 'true'
-        run: python -m unittest -v test_edeka_current
+        if: steps.gate.outputs.other == 'true' || steps.gate.outputs.edeka == 'true' || steps.gate.outputs.marxheim == 'true'
+        run: python -m unittest -v test_edeka_current test_rewe_marxheim
       - name: EDEKA Marktangebote aktualisieren
         id: edeka
         if: steps.gate.outputs.edeka == 'true'
@@ -82,8 +86,13 @@ jobs:
         if: steps.gate.outputs.other == 'true'
         continue-on-error: true
         run: python crawler_pages.py
+      - name: REWE Marxheim aktualisieren
+        id: marxheim
+        if: steps.gate.outputs.marxheim == 'true'
+        continue-on-error: true
+        run: python rewe_marxheim.py
       - name: Archiv und EDEKA-Bilder speichern
-        if: steps.edeka.outcome == 'success' || steps.edeka.outcome == 'failure' || steps.other.outcome == 'success'
+        if: steps.edeka.outcome == 'success' || steps.edeka.outcome == 'failure' || steps.other.outcome == 'success' || steps.marxheim.outcome == 'success' || steps.marxheim.outcome == 'failure'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -98,5 +107,5 @@ jobs:
             echo "Keine echten Änderungen an Angeboten, Bildern oder Gültigkeitszeiträumen."
           fi
       - name: Importstatus prüfen
-        if: steps.edeka.outcome == 'failure' || steps.other.outcome == 'failure'
+        if: steps.edeka.outcome == 'failure' || steps.other.outcome == 'failure' || steps.marxheim.outcome == 'failure'
         run: exit 1
