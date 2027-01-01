@@ -6,6 +6,7 @@ on:
     paths:
       - 'crawler_pages.py'
       - 'edeka_current.py'
+      - 'test_edeka_current.py'
       - '.github/workflows/update-offers.yml'
   schedule:
     - cron: '15 4 * * *'
@@ -23,6 +24,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -33,35 +36,54 @@ jobs:
         run: |
           python - <<'PY'
           import json, os
-          from datetime import datetime
+          from collections import Counter
+          from datetime import date, datetime
           from pathlib import Path
           from zoneinfo import ZoneInfo
           event=os.environ.get('EVENT_NAME','')
-          run=event in ('push','workflow_dispatch')
-          reason=f'Ereignis {event}'
-          if event=='schedule':
-              now=datetime.now(ZoneInfo('Europe/Berlin'))
-              p=Path('data/offers.json')
-              data=json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
-              today=now.date().isoformat(); periods=data.get('validity',{})
-              expired=[store for store,v in periods.items() if isinstance(v,dict) and v.get('valid_until') and v['valid_until']<today]
-              missing=[store for store in ('REWE','GLOBUS','EDEKA_BUCH','EDEKA_HALLER') if not periods.get(store)]
-              run=bool(expired or missing)
-              reason='fällig: '+', '.join(expired+missing) if run else 'alle Angebotszeiträume noch gültig'
-          print('Aktualisierung:',run,'-',reason)
-          with open(os.environ['GITHUB_OUTPUT'],'a',encoding='utf-8') as f: f.write(f'run={str(run).lower()}\n')
+          today=datetime.now(ZoneInfo('Europe/Berlin')).date()
+          p=Path('data/offers.json')
+          data=json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
+          periods=data.get('validity',{})
+          counts=Counter(p.get('store') for p in data.get('products',[]) if p.get('active') is True)
+          def needs(store):
+              v=periods.get(store) or {}
+              try:
+                  start=date.fromisoformat(v['valid_from'])
+                  end=date.fromisoformat(v['valid_until'])
+                  return not start<=today<=end or counts[store]<(25 if store.startswith('EDEKA') else 1)
+              except (KeyError, ValueError, TypeError):
+                  return True
+          changed=set()
+          if event=='push':
+              with open(os.environ['GITHUB_EVENT_PATH'],encoding='utf-8') as f:
+                  for c in json.load(f).get('commits',[]):
+                      changed.update(c.get('modified',[])+c.get('added',[]))
+          other=event=='workflow_dispatch' or ('crawler_pages.py' in changed and 'edeka_current.py' not in changed) or any(needs(s) for s in ('REWE','GLOBUS'))
+          edeka=event in ('workflow_dispatch','push') or any(needs(s) for s in ('EDEKA_BUCH','EDEKA_HALLER'))
+          print('Aktualisierung REWE/GLOBUS:',other,'EDEKA:',edeka,'aktive Produkte:',dict(counts))
+          with open(os.environ['GITHUB_OUTPUT'],'a',encoding='utf-8') as f:
+              f.write(f'other={str(other).lower()}\n')
+              f.write(f'edeka={str(edeka).lower()}\n')
           PY
       - name: Abhängigkeiten installieren
-        if: steps.gate.outputs.run == 'true'
-        run: pip install requests beautifulsoup4 pypdf fonttools pymupdf pillow
-      - name: REWE und GLOBUS aktualisieren
-        if: steps.gate.outputs.run == 'true'
-        run: python crawler_pages.py
-      - name: EDEKA Blätterkataloge aktualisieren
-        if: steps.gate.outputs.run == 'true'
+        if: steps.gate.outputs.other == 'true' || steps.gate.outputs.edeka == 'true'
+        run: pip install requests beautifulsoup4 lxml pypdf fonttools pymupdf pillow
+      - name: Regressionstests
+        if: steps.gate.outputs.other == 'true' || steps.gate.outputs.edeka == 'true'
+        run: python -m unittest -v test_edeka_current
+      - name: EDEKA Marktangebote aktualisieren
+        id: edeka
+        if: steps.gate.outputs.edeka == 'true'
+        continue-on-error: true
         run: python edeka_current.py
+      - name: REWE und GLOBUS aktualisieren
+        id: other
+        if: steps.gate.outputs.other == 'true'
+        continue-on-error: true
+        run: python crawler_pages.py
       - name: Archiv und EDEKA-Bilder speichern
-        if: steps.gate.outputs.run == 'true'
+        if: steps.edeka.outcome == 'success' || steps.edeka.outcome == 'failure' || steps.other.outcome == 'success'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -75,3 +97,6 @@ jobs:
           else
             echo "Keine echten Änderungen an Angeboten, Bildern oder Gültigkeitszeiträumen."
           fi
+      - name: Importstatus prüfen
+        if: steps.edeka.outcome == 'failure' || steps.other.outcome == 'failure'
+        run: exit 1

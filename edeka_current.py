@@ -1,11 +1,13 @@
-import io,json,re,unicodedata
-from datetime import datetime
+import io,json,re,unicodedata,subprocess
+from datetime import date, datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 import requests
 from pypdf import PdfReader
 import fitz
 from PIL import Image
+from lxml import html
+from urllib.parse import urlparse
 
 OUT=Path('data/offers.json'); TZ=ZoneInfo('Europe/Berlin')
 IMG_ROOT=Path('data/edeka-images')
@@ -14,18 +16,75 @@ MARKETS={
  'EDEKA_BUCH':{'name':'EDEKA Buch Hofheim','market':'https://www.edeka.de/maerkte/046253/','pdf':'https://blaetterkatalog.edeka.de/SUEDWEST/MG_328_ED_ABH/blaetterkatalog/pdf/complete.pdf'},
  'EDEKA_HALLER':{'name':'E center Haller Raunheim','market':'https://www.edeka.de/maerkte/042385/','pdf':'https://blaetterkatalog.edeka.de/SUEDWEST/MG_328_EC_Raunheim/blaetterkatalog/pdf/complete.pdf'}
 }
-FALLBACK_PERIOD=('2026-09-07','2026-09-12')
-FALLBACK_COMMON=[
- ('Paulaner Spezi','auch Zero, koffeinhaltig, 20 x 0,5 L, zzgl. 3,10 Pfand',10.99),('Meggle Feine Butter, Joghurt Butter oder Streichzart ungesalzen','250 g',1.29),('Wagner Die Backfrische Pizza, Piccolinis oder Big City','versch. Sorten, tiefgefroren, 270–440 g',1.99),('Ritter Sport Schokolade Bunte Vielfalt','versch. Sorten, 100 g',0.99),('Frische Schweinefilets','ideal für zarte Medaillons, 1 kg',9.99),('EDEKA Herzstücke Traubenmix hell und rot','kernlos, 500 g',1.99),('Dallmayr Crema d’Oro, Fairtrade Organic','weitere Sorten, ganze Bohnen, 750 g–1 kg',12.99),('EDEKA zuhause Glaswasserkocher','Easy-Fill-Deckel, Temperaturvorwahl, Warmhaltefunktion',29.99),('EDEKA zuhause 4 in 1 Snack Maker','870 Watt, 4 wechselbare Aluguss-Platten',27.99),('EDEKA zuhause XL Heißluft-Fritteuse','Touch-Display, 12 Programme, 6,5 L',44.00),('Gut & Günstig Gartensack faltbar','Farbe Grün oder Grau',2.99)]
-FALLBACK_EXTRA={'EDEKA_BUCH':[('Hofglück Rückensteaks','vom Schwein, gewürzt, ca. 320 g, 1 kg',9.99)],'EDEKA_HALLER':[('MEPAL Trinkflasche','auslaufsicher, 400 ml, versch. Motive',11.99)]}
-
 def slug(s):
  s=unicodedata.normalize('NFKD',s).encode('ascii','ignore').decode().lower(); return re.sub(r'[^a-z0-9]+','-',s).strip('-')[:110]
 def clean(s): return re.sub(r'\s+',' ',(s or '').replace('\xa0',' ').replace('­','')).strip(' |:;,.–-')
 def parse_period(text):
- t=re.sub(r'\s+','',text.replace('•',''));m=re.search(r'(\d{1,2})\.(\d{1,2})\.?(?:\d{4})?[–-](\d{1,2})\.(\d{1,2})\.(\d{4})',t)
- if not m:return None
- d1,m1,d2,m2,y=m.groups();return f'{y}-{int(m1):02d}-{int(d1):02d}',f'{y}-{int(m2):02d}-{int(d2):02d}'
+ # Preserve explicit start/end years. Infer the previous year only if the
+ # first year is omitted and the start month/day follows the end month/day.
+ pattern=r'(\d{1,2})\.\s*(\d{1,2})\.\s*(?:(\d{4})\s*)?(?:bis(?:\s+zum)?|[–—−-])\s*(\d{1,2})\.\s*(\d{1,2})\.\s*(\d{4})'
+ for m in re.finditer(pattern,text,re.I):
+  d1,m1,y1,d2,m2,y2=m.groups()
+  try:
+   end=date(int(y2),int(m2),int(d2))
+   start=date(int(y1) if y1 else end.year-((int(m1),int(d1))>(end.month,end.day)),int(m1),int(d1))
+   if 0<=(end-start).days<=14:return start.isoformat(),end.isoformat()
+  except ValueError:continue
+ return None
+
+def require_current(period):
+ today=datetime.now(TZ).date().isoformat()
+ if not period or not period[0]<=today<=period[1]:
+  raise RuntimeError(f'Kein aktueller gültiger Angebotszeitraum: {period}')
+
+def parse_market_html(raw,meta):
+ root=html.fromstring(raw,parser=html.HTMLParser(encoding="utf-8"))
+ heading=next((h for h in root.xpath('//h2') if 'Angebote der Woche bei' in h.text_content()),None)
+ expected=meta['name'].rsplit(' ',1)[0]
+ if heading is None or expected.casefold() not in heading.text_content().casefold():
+  raise RuntimeError('Markt auf Angebotsseite nicht bestätigt')
+ text=' '.join(root.text_content().split())
+ m=re.search(r'Gültig vom\s+(\d{1,2}\.\d{1,2}\.\d{4}\s+bis zum\s+\d{1,2}\.\d{1,2}\.\d{4})',text,re.I)
+ period=parse_period(m.group(1)) if m else None
+ require_current(period)
+ # Only the market-specific cards, not the nationwide hero or dialog copies.
+ cards=root.xpath('//li[starts-with(@id,"filter-results-item-")]/article')
+ offers={}
+ for card in cards:
+  heads=card.xpath('.//h4')
+  if len(heads)!=1:continue
+  name=clean(re.sub(r'^\s*Angebot:\s*','',heads[0].text_content()))
+  if not name:continue
+  price_labels=[' '.join(t.text_content().split()) for t in card.xpath('.//span[contains(concat(" ",normalize-space(@class)," ")," sr-only ")]')]
+  prices={float(m.group(1).replace(',','.')) for t in price_labels for m in [re.match(r'(?:Festpreis|Rabattierter Preis) von\s+(\d{1,4}[.,]\d{2})\s*€',t,re.I)] if m}
+  # App-only and PAYBACK-only deals have no unconditional cash price.
+  if len(prices)!=1:continue
+  price=prices.pop()
+  if not 0<price<=9999:continue
+  qty=clean(' '.join(t.text_content() for t in card.xpath('.//p')))
+  images=card.xpath('.//img/@src')
+  image=next((u for u in images if urlparse(u).scheme=='https' and urlparse(u).hostname=='offer-images.api.edeka'),'')
+  key=slug(name)
+  if not key:continue
+  offer={'name':name,'quantity':qty,'price':price,'image':image}
+  if key in offers and offers[key]['price']!=price:
+   # Different packs with the same title must not overwrite one another.
+   key=slug(name+' '+qty)
+   offer['name']=clean(name+' '+qty)
+  if key and key not in offers:offers[key]=offer
+ if len(offers)<25:raise RuntimeError(f'Nur {len(offers)} reguläre Marktangebote aus {len(cards)} Karten')
+ return list(offers.values()),period,len(cards)
+
+def parse_market(store,meta):
+ url=meta['market'].rstrip('/')+'/angebote/'
+ result=subprocess.run(['curl','--fail','--silent','--show-error','--location','--max-time','60','--write-out','\n%{url_effective}',url],check=True,capture_output=True,timeout=65)
+ raw,effective=result.stdout.rsplit(b'\n',1);effective=effective.decode('ascii')
+ if urlparse(effective).hostname not in ('www.edeka.de','edeka.de') or urlparse(effective).path.rstrip('/')!=urlparse(url).path.rstrip('/'):
+  raise RuntimeError(f'Unerwartete Weiterleitung: {effective}')
+ offers,period,cards=parse_market_html(raw,meta)
+ print(store,'Marktseite:',len(offers),'reguläre Angebote aus',cards,'Karten; Zeitraum',period)
+ return offers,period,url
+
 def normalized_history_fields(quantity,price):
  q=(quantity or '').lower().replace(',','.')
  m=re.search(r'\b(1|100)\s*(kg|g|l|ml)\s*=\s*(\d+(?:\.\d+)?)',q)
@@ -84,7 +143,7 @@ def parse_page(page,page_no):
   price=float(p['t'].replace(',','.'))
   if not .09<=price<=199.99:continue
   # Only explicit AKTION/TIPP cards are imported automatically. Discount/app cards on
-  # the cover use more complex typography and remain covered by the verified fallback.
+  # the cover use more complex typography and are not guessed.
   marker=near(fr,p,95,75,135,lambda t:'aktion' in t.casefold() or 'tipp' in t.casefold())
   if not marker:continue
   if near(fr,p,100,-35,35,lambda t:'uvp' in t.casefold()):continue
@@ -94,7 +153,6 @@ def parse_page(page,page_no):
   if k in seen:continue
   seen.add(k);out.append({'name':name,'quantity':qty,'price':price,'page':page_no,'x':p['x'],'y':p['y'],'pw':pw,'ph':ph})
  return out
-def fallback(store):return [{'name':n,'quantity':q,'price':p,'page':None} for n,q,p in FALLBACK_COMMON+FALLBACK_EXTRA[store]],FALLBACK_PERIOD
 
 def crop_rect(o):
  # Coordinates in pypdf use a bottom-left origin. The offer price is near the right
@@ -107,9 +165,7 @@ def crop_rect(o):
 
 def render_offer_images(store,pdf_bytes,offers):
  folder=IMG_ROOT/store.lower();folder.mkdir(parents=True,exist_ok=True)
- # Current offers are all that the UI shows. Removing old crops avoids unbounded repo growth.
- for old in folder.glob('*.jpg'):
-  old.unlink()
+ # Retain previously referenced archive images; only replace a matching crop.
  doc=fitz.open(stream=pdf_bytes,filetype='pdf');made=0
  for o in offers:
   if not all(k in o for k in ('page','x','y','pw','ph')) or not o.get('page'):continue
@@ -132,21 +188,13 @@ def parse_pdf(store,meta):
  r=requests.get(meta['pdf'],headers=HEAD,timeout=90);r.raise_for_status();pdf_bytes=r.content;reader=PdfReader(io.BytesIO(pdf_bytes))
  if len(reader.pages)<10:raise RuntimeError('zu wenige PDF-Seiten')
  period=parse_period('\n'.join((p.extract_text() or '') for p in reader.pages[:3]))
- if not period:raise RuntimeError('Gültigkeitszeitraum fehlt')
+ require_current(period)
  found=[]
  for i,p in enumerate(reader.pages,1):found.extend(parse_page(p,i))
  merged={}
  for o in found:
   k=slug(o['name'])
   if k and k not in merged:merged[k]=o
- # Overlay individually verified cover/market-page prices, but retain coordinates
- # from an automatically detected matching tile so it can still receive an image.
- verified,_=fallback(store)
- for o in verified:
-  k=slug(o['name'])
-  if k in merged:
-   base=merged[k];base['name']=o['name'];base['quantity']=o['quantity'];base['price']=o['price'];merged[k]=base
-  else:merged[k]=o
  offers=list(merged.values())
  if len(offers)<25:raise RuntimeError(f'nur {len(offers)} sicher erkannte Angebote')
  image_count=render_offer_images(store,pdf_bytes,offers)
@@ -158,38 +206,50 @@ def dedupe(hist):
   k=(h.get('date'),h.get('price'),h.get('quantity',''))
   if k not in seen:seen.add(k);out.append(h)
  return out
-def apply_store(data,store,meta,offers,period,mode,pages=None,image_count=0):
- today=datetime.now(TZ).date().isoformat();vf,vu=period;current=vf<=today<=vu;merged={p.get('id'):p for p in data.get('products',[]) if p.get('id')}
+def apply_store(data,store,meta,offers,period,mode,pages=None,image_count=0,source=None):
+ require_current(period);today=datetime.now(TZ).date().isoformat();vf,vu=period;current=True;merged={p.get('id'):p for p in data.get('products',[]) if p.get('id')}
  for p in merged.values():
   if p.get('store')==store:p['active']=False
  if current:
   for o in offers:
    pid=store.lower()+'-'+slug(o['name']);p=merged.get(pid) or {'id':pid,'name':o['name'],'brand':'','quantity':o.get('quantity',''),'category':'Markt-Angebot','image':'','store':store,'history':[]}
-   p.update({'name':o['name'],'quantity':o.get('quantity',''),'category':'Markt-Angebot','image':o.get('image',''),'store':store,'active':True,'last_seen':today,'valid_from':vf,'valid_until':vu})
+   if p.get('valid_from')!=vf or p.get('valid_until')!=vu or not p.get('last_seen'):p['last_seen']=today
+   p.update({'name':o['name'],'quantity':o.get('quantity',''),'category':'Markt-Angebot','image':o.get('image') or p.get('image',''),'store':store,'active':True,'valid_from':vf,'valid_until':vu})
    if o.get('page'):p['source_page']=o['page']
    else:p.pop('source_page',None)
    hist=[h for h in p.get('history',[]) if h.get('date')!=vf];hist.append(history_observation(vf,o['price'],o.get('quantity','')));p['history']=dedupe(hist);merged[pid]=p
- data['products']=[p for p in merged.values() if p and p.get('history')]
- v={'valid_from':vf,'valid_until':vu,'source':meta['pdf'],'mode':mode,'images':image_count}
+ data['products']=list(merged.values())
+ v={'valid_from':vf,'valid_until':vu,'source':source or meta['pdf'],'mode':mode,'images':image_count}
  if pages:v['pages']=pages
- data.setdefault('validity',{})[store]=v;data.setdefault('sources',{})[store]=meta['pdf'];data.setdefault('last_import_count',{})[store]=len(offers) if current else 0
+ data.setdefault('validity',{})[store]=v;data.setdefault('sources',{})[store]=source or meta['pdf'];data.setdefault('last_import_count',{})[store]=len(offers) if current else 0
  return len(offers) if current else 0
 def main():
- data=json.loads(OUT.read_text(encoding='utf-8')) if OUT.exists() else {'products':[]};counts={}
+ data=json.loads(OUT.read_text(encoding='utf-8')) if OUT.exists() else {'products':[]}
+ before=json.dumps(data,sort_keys=True,ensure_ascii=False)
+ errors=[]; counts={}
  for store,meta in MARKETS.items():
   try:
-   offers,period,pages,image_count=parse_pdf(store,meta);mode='official_leaflet_pdf_strong_pairs_with_images';print(store,':',len(offers),'sicher gepaarte Angebote aus',pages,'Seiten;',image_count,'Bilder')
+   try:
+    offers,period,source=parse_market(store,meta)
+    mode='official_market_html';pages=None;image_count=sum(bool(o.get('image')) for o in offers)
+   except Exception as e:
+    print(store,'Marktseite fehlgeschlagen:',e,'-> offizieller PDF-Prospekt')
+    offers,period,pages,image_count=parse_pdf(store,meta)
+    source=meta['pdf'];mode='official_leaflet_pdf_strong_pairs_with_images'
+   if len({slug(o['name']) for o in offers})!=len(offers) or len(offers)<25:raise RuntimeError('Angebotsliste nicht eindeutig oder unvollständig')
+   counts[store]=apply_store(data,store,meta,offers,period,mode,pages,image_count,source)
+   active=[p for p in data['products'] if p.get('store')==store and p.get('active')]
+   if len(active)!=counts[store] or len(active)<25:raise RuntimeError(f'Plausibilitätsprüfung: {len(active)} aktive Angebote')
+   print('CHECK',store,'aktiv',len(active),'Zeitraum',*period,'Bilder',image_count,'Quelle',source,'OK')
   except Exception as e:
-   print(store,'PDF-Import fehlgeschlagen:',e,'-> 12er-Fallback');offers,period=fallback(store);pages=None;image_count=0;mode='verified_official_snapshot_fallback'
-  counts[store]=apply_store(data,store,meta,offers,period,mode,pages,image_count)
- data['last_import_count']['total']=sum(v for k,v in data['last_import_count'].items() if k!='total' and isinstance(v,int));data['active_offer_count']=sum(1 for p in data['products'] if p.get('active') is True);data['updated_at']=datetime.now(TZ).isoformat(timespec='seconds')
- OUT.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');print('EDEKA aktiv:',counts,'Gesamt aktiv:',data['active_offer_count'])
- # Plausibilitätsprüfung nur für tatsächlich aktive Perioden. Frühere feste
- # Beispielprodukte dürfen einen neuen Wochenimport nicht blockieren.
- for store in MARKETS:
-  active=[p for p in data['products'] if p.get('store')==store and p.get('active')]
-  period=data.get('validity',{}).get(store,{})
-  is_current=bool(period.get('valid_from')<=datetime.now(TZ).date().isoformat()<=period.get('valid_until')) if period.get('valid_from') and period.get('valid_until') else False
-  if is_current and len(active)<25:raise RuntimeError(f'Plausibilitätsprüfung {store}: nur {len(active)} aktive Angebote')
-  print('CHECK',store,'aktiv',len(active),'Zeitraum',period.get('valid_from'),period.get('valid_until'),'OK')
+   errors.append(f'{store}: {e}')
+   print('IMPORT FEHLER',errors[-1])
+ data.setdefault('last_import_count',{})['total']=sum(v for k,v in data.get('last_import_count',{}).items() if k!='total' and isinstance(v,int))
+ data['active_offer_count']=sum(1 for p in data['products'] if p.get('active') is True)
+ if json.dumps(data,sort_keys=True,ensure_ascii=False)!=before:
+  data['updated_at']=datetime.now(TZ).isoformat(timespec='seconds')
+  OUT.parent.mkdir(parents=True,exist_ok=True)
+  tmp=OUT.with_suffix('.tmp');tmp.write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8');tmp.replace(OUT)
+ print('EDEKA aktiv:',counts,'Gesamt aktiv:',data['active_offer_count'])
+ if errors:raise RuntimeError('; '.join(errors))
 if __name__=='__main__':main()

@@ -64,16 +64,16 @@ def get(url):
 
 def parse_period(text):
  patterns=[
-  r'(?:Angebot\s+gültig\s+vom\s*|Gültig\s+vom\s*)?(\d{1,2})\.(\d{1,2})(?:\.(\d{2,4}))?\s*(?:bis(?:\s+zum)?|[-–])\s*(\d{1,2})\.(\d{1,2})\.(\d{2,4})',
+  r'(?:Angebot\s+gültig\s+vom\s*|Gültig\s+vom\s*)?(\d{1,2})\.(\d{1,2})(?:\.(\d{2,4})?)?\s*(?:bis(?:\s+zum)?|[-–])\s*(\d{1,2})\.(\d{1,2})\.(\d{2,4})',
   r'(\d{1,2})\.(\d{1,2})\.(\d{2,4})\s*[-–]\s*(\d{1,2})\.(\d{1,2})\.(\d{2,4})'
  ]
  for pat in patterns:
   m=re.search(pat,text,re.I)
   if not m: continue
   try:
-   d1,mo1,y1,d2,mo2,y2=m.groups(); y2=int(y2); y2=y2+2000 if y2<100 else y2; y1=int(y1) if y1 else y2; y1=y1+2000 if y1<100 else y1
+   d1,mo1,y1,d2,mo2,y2=m.groups(); y2=int(y2); y2=y2+2000 if y2<100 else y2; y1=int(y1) if y1 else y2-((int(mo1),int(d1))>(int(mo2),int(d2))); y1=y1+2000 if y1<100 else y1
    start=date(y1,int(mo1),int(d1)); end=date(y2,int(mo2),int(d2))
-   return {'valid_from':start.isoformat(),'valid_until':end.isoformat()}
+   if start<=end:return {'valid_from':start.isoformat(),'valid_until':end.isoformat()}
   except ValueError: pass
  return None
 
@@ -221,9 +221,13 @@ def main():
    accepted[st]=None; print(st,'nicht übernommen: Zeitraum fehlt/veraltet oder keine Angebote:',period,len(items))
  merged={}
  for old in data.get('products',[]):
-  st=old.get('store') or 'REWE'; old['store']=st; pid=st.lower()+'-'+slug(old.get('name') or old.get('id',''))
+  st=old.get('store') or 'REWE'
+  # EDEKA has its own importer and product identifiers. Never rewrite its archive.
+  if st not in ('REWE','GLOBUS'):
+   merged[old['id']]=old;continue
+  old['store']=st; pid=st.lower()+'-'+slug(old.get('name') or old.get('id',''))
   if not pid:continue
-  old['id']=pid; old['history']=dedupe_history(old.get('history',[])); old['active']=period_is_current(validity.get(st),today); merged[pid]=old
+  old['id']=pid; old['history']=dedupe_history(old.get('history',[])); old['active']=bool(old.get('active') and period_is_current(validity.get(st),today)); merged[pid]=old
  for st,items in accepted.items():
   if items is None:continue
   for item in merged.values():
